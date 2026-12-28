@@ -1,6 +1,8 @@
 {
   "license": "CC-BY-SA-4.0",
   "vehicle": "Hyundai i30 FD, owner-reported 2010 1.6 CVVT automatic",
+  "owner_reported_production_year": 2009,
+  "owner_reported_model_year": 2010,
   "applicability": "Observed vehicle only; ECU calibration ID unavailable in current evidence",
   "offset_origin": "Zero-based first byte after the 61 xx response prefix",
   "status": "Empirical candidates, not Hyundai factory definitions",
