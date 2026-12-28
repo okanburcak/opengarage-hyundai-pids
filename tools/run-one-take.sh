@@ -36,4 +36,7 @@ done
 if [[ ! -r "$serial_device" || ! -w "$serial_device" ]]; then
     sudo /usr/bin/setfacl -m "u:$(id -u):rw" "$serial_device"
 fi
+if [[ "${1:-}" == "--prepare-only" ]]; then
+    exit 0
+fi
 exec "$python_path" "$script_dir/capture-hyundai-one-take.py" "$@"

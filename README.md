@@ -60,6 +60,29 @@ per-capture and pooled summaries. `--details` adds zero-based exchange indices a
 sample values. In all 19 published `21A0` replies, a third field exactly matches
 the difference of the two RPM-like channels. Their physical identities remain open.
 
+## Guided session on Ubuntu
+
+With the dependencies below installed and a paired Bluetooth SPP reader, run
+`./capture.py` once. It uses the project's virtual environment if present.
+Park outdoors in P, apply the parking brake and close all other diagnostic apps.
+Stay with the car and keep it stationary. The launcher uses `/dev/rfcomm0` by
+default. If unbound, choose the paired reader by number. Binding or granting
+access may prompt for sudo. For a different serial port use `--port`.
+
+1. Switch the ignition on with the engine off. Press Enter and wait for the next prompt.
+2. Start the cold engine and press Enter. Leave the engine idling.
+3. At normal operating temperature press Enter. The 30-cycle extended check follows automatically.
+
+The tool checks speed and RPM and displays the initial coolant temperature.
+Cold and warm are operator labels. It does not monitor temperature between runs.
+Use Q at a stage prompt to pause, or Ctrl+C to stop. Rerun the launcher to resume
+the latest unfinished session. Select N for a fresh session if conditions changed.
+
+The private ZIP under `~/OpenGarage/` updates after every completed recording.
+It contains only this session's raw JSON reports, including identifiers and
+timestamps. Detailed logs and interrupted attempts stay in the session folder.
+Nothing is uploaded. Inspect the archive before sharing.
+
 ## Capture from a vehicle
 
 Close/disconnect all other OBD software. Keep the vehicle stationary in P with

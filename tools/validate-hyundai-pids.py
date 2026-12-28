@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: MIT
 """Read-only, stationary Hyundai PID validation capture. Close pyOBD first."""
 import argparse
+from contextlib import contextmanager
 import fcntl
 import importlib.util
 from pathlib import Path
@@ -13,7 +14,7 @@ import termios
 spec = importlib.util.spec_from_file_location('backend', Path(__file__).with_name('probe-hyundai.py'))
 b = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(b)
-b.ALLOWED = {'0100', '0105', '010F', '010B', '0111', '010C', '2102', '2103', '2104', '21A0', '0104', '0106', '0107', '010E', '0114', '0115'}
+b.ALLOWED = {'010D', '0100', '0105', '010F', '010B', '0111', '010C', '2102', '2103', '2104', '21A0', '0104', '0106', '0107', '010E', '0114', '0115'}
 REFS = ('0105', '010F', '010B', '0111')
 
 
@@ -24,9 +25,43 @@ def port_owners(device):
     return {int(pid) for pid in result.stdout.split()}
 
 
+@contextmanager
+def exclusive_port(device):
+    with b.serial.Serial(device, 38400, timeout=.2, write_timeout=3, exclusive=True) as port:
+        fcntl.ioctl(port.fileno(), termios.TIOCEXCL)
+        try:
+            if port_owners(device) - {os.getpid()}:
+                raise RuntimeError('Port ownership changed. Stopping before requests.')
+            yield port
+        finally:
+            # A persistent tty can retain exclusivity across separate capture processes.
+            fcntl.ioctl(port.fileno(), termios.TIOCNXCL)
+
+
+def check_stationary(probe):
+    entry = probe.exchange('010D', role='stationary check')
+    if entry['analysis'].get('standard', {}).get('value') != 0:
+        raise RuntimeError('Stationary vehicle not confirmed. Stop and park in P.')
+
+
+def check_engine(probe, stage):
+    def read(pid):
+        return probe.exchange(pid, role='stage check')['analysis'].get('standard', {}).get('value')
+
+    rpm, coolant = read('010C'), read('0105')
+    print(f'Engine: {rpm} rpm, coolant {coolant} °C', flush=True)
+    if rpm is None:
+        raise RuntimeError('Cannot verify engine RPM. Check ignition and adapter.')
+    if stage == 'ignition' and rpm != 0:
+        raise RuntimeError('Ignition stage needs the engine OFF.')
+    if stage != 'ignition' and rpm == 0:
+        raise RuntimeError('Start the engine before this stage.')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port', default='/dev/rfcomm0')
+    parser.add_argument('--warm-idle', action='store_true', help='Verify stationary running engine for guided capture')
     parser.add_argument('--label', default='petrol-idle', help='Actual condition; does not change the vehicle')
     parser.add_argument('--cycles', type=int, choices=range(1, 31), default=10)
     parser.add_argument('--focus-trims', action='store_true', help='Dedicated 2104 fuel-trim validation')
@@ -55,10 +90,7 @@ def main():
     error = None
     label = re.sub(r'[^A-Za-z0-9_-]', '-', args.label)[:50]
     try:
-        with b.serial.Serial(args.port, 38400, timeout=.2, write_timeout=3, exclusive=True) as port:
-            fcntl.ioctl(port.fileno(), termios.TIOCEXCL)
-            if port_owners(args.port) - {os.getpid()}:
-                raise RuntimeError('Another process opened the adapter; no commands sent.')
+        with exclusive_port(args.port) as port:
             probe = b.Probe(port, args.output_dir, 'validation-' + label)
             probe.document.update(capture_type='bracketed PID validation', condition=label,
                                   definition_reference='Empirical candidates; not factory-verified definitions',
@@ -74,10 +106,16 @@ def main():
             for command in ('ATCAF1', 'ATCFC1'):
                 probe.configure(command)
             probe.address('7E0', '7E8')
+            if args.warm_idle:
+                check_stationary(probe)
+                check_engine(probe, 'warm')
             support = probe.exchange('0100')['analysis'].get('support_bitmap_hex')
             if not support or not all(b.bitmap_supports(support, int(c[2:], 16)) for c in references):
                 raise RuntimeError('Required standard reference PIDs are not advertised; stopping.')
             for cycle in range(1, args.cycles + 1):
+                if args.warm_idle:
+                    check_stationary(probe)
+                    print(f'Progress: {cycle}/{args.cycles}', flush=True)
                 # Give each bracket a unique cycle ID so the offline decoder cannot
                 # accidentally compare a different reference group in this round.
                 for index, reference in enumerate(references):
