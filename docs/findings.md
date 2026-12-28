@@ -1,8 +1,8 @@
 # Findings and applicability
 
-The supplied vehicle description is Hyundai i30 FD, model year 2010, 1.6 CVVT,
-automatic, with an LPG conversion. Model/engine details are owner-reported, not VIN
-verified. Captures include petrol, LPG and fuel-unconfirmed conditions. Do not infer
+The owner reports a Hyundai i30 FD 1.6 CVVT automatic with an LPG conversion,
+produced in 2009 and described as model year 2010. These details have not been
+verified against the VIN. Captures include petrol, LPG and fuel-unconfirmed conditions. Do not infer
 that a formula applies to all Hyundai/Kia ECUs, or even every i30 FD calibration.
 
 Engine requests use `7E0` -> `7E8`; the known transmission request uses
@@ -45,6 +45,30 @@ they do not establish when a misfire occurred or prove a mechanical diagnosis.
 No complete ECU image was acquired. Readable diagnostic responses are not a
 firmware backup. No calibration ID is established in the published evidence. The
 prepared full one-take capture has only been exercised against a simulator so far.
+
+## 2009 reference comparison
+
+Use the [2009 request list](../data/i30-2009-commands.json) as a starting point.
+[Capture 04](../evidence/captures/capture-04.json) returned positive replies
+for 27 of 32 Mode 01 requests and all four engine blocks. The adapter returned
+`NO DATA` for `0133`, `013E`, `0142`, `014D` and `014E` in that run. A single
+miss leaves support unresolved.
+
+The [OBDb Hyundai-i30 2009 fixtures](https://github.com/OBDb/Hyundai-i30/tree/02186a103411e5d4edfa976cff70468c1eceafaf/tests/test_cases/2009/commands)
+show the following lengths (including `61 xx`) and first four bytes after that
+prefix. Each row covers every example for that request at the linked revision.
+
+| Request | OBDb examples | OBDb bytes / start | Capture 04 bytes / start |
+|---|---:|---|---|
+| `2101` | 7 | 38 / `FF 01 00 00` | 15 / `FF 80 00 00` |
+| `2102` | 19 | 60 / `7C 7E E7 0F` | 60 / `0F FF E7 F0` |
+| `2103` | 15 | 49 / `57 40 FB 87` | 49 / `EA 2A FF E1` |
+| `2104` | 5 | 47 / `04 00 80 53` | 47 / `AB E1 E1 EF` |
+
+Three lengths agree, yet all four starts differ. Check individual fields against
+paired readings before reusing offsets. The [2009 support list](https://github.com/OBDb/Hyundai-i30/blob/02186a103411e5d4edfa976cff70468c1eceafaf/tests/test_cases/2009/command_support.yaml)
+also marks `7E1 → 7E9` request `21A0` unsupported. This vehicle returned 19 positive
+replies across four other captures. Keep that request in the vehicle profile.
 
 ## Exploratory field relationships
 

@@ -1,8 +1,9 @@
 # OpenGarage Hyundai PID research
 
 Read-only capture tools and reproducible, **provisional** decoding research for an
-owner-reported **2010 Hyundai i30 FD 1.6 CVVT automatic**, with petrol/LPG operation
-in historical captures. Tested with Ubuntu and an ELM327-compatible Bluetooth SPP
+owner-reported **Hyundai i30 FD 1.6 CVVT automatic** built in **2009** (reported
+model year 2010), with petrol/LPG operation in historical captures.
+Tested with Ubuntu and an ELM327-compatible Bluetooth SPP
 adapter. This is research for OpenGarage, not a complete diagnostic application.
 
 **Seven candidate readings; not a fully decoded ECU.** The best-supported finding
@@ -91,7 +92,7 @@ rounds, with a 90-second repeat-loop budget checked between rounds. Setup, initi
 reads and finishing an in-progress round add time. Individual reply timeouts stop
 on a missing prompt. No arbitrary PID sweep, ECU writes, code clears, security
 access, ECU reset or actuator requests are sent. `ATZ` resets the adapter, not the ECU.
-The 2009 list is a research starting point, not proof of support on every FD car.
+See the [2009 reference comparison](docs/findings.md#2009-reference-comparison) for differences from this car.
 
 Outputs go into ignored `captures/<timestamp>/`: raw TXT/JSON plus automatic
 `decoded.json` and `decoded-summary.txt`. Serial ownership is checked before and

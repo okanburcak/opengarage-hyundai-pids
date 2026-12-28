@@ -40,3 +40,8 @@ is MIT. See also the [Pelican i30 parameter catalog](https://pelican.clutch.engi
 
 The published captures provide the observations. These adaptations do not
 establish OBDb support for this vehicle.
+
+The 2009 comparison in `docs/findings.md` summarizes [OBDb contributors' Hyundai-i30 test cases](https://github.com/OBDb/Hyundai-i30/tree/02186a103411e5d4edfa976cff70468c1eceafaf/tests/test_cases/2009)
+under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+It groups responses by request and compares their lengths and initial data
+bytes with capture 04.
