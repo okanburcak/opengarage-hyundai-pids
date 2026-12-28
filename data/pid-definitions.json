@@ -1,0 +1,94 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "vehicle": "Hyundai i30 FD, owner-reported 2010 1.6 CVVT automatic",
+  "applicability": "Observed vehicle only; ECU calibration ID unavailable in current evidence",
+  "offset_origin": "Zero-based first byte after the 61 xx response prefix",
+  "status": "Empirical candidates, not Hyundai factory definitions",
+  "mappings": {
+    "2102": [
+      {
+        "name": "coolant_temperature",
+        "offset": 31,
+        "width": 1,
+        "byte_order": "big",
+        "multiply": 0.75,
+        "add": -48,
+        "unit": "degC",
+        "reference": "0105",
+        "confidence": "strong empirical candidate"
+      },
+      {
+        "name": "intake_air_temperature",
+        "offset": 33,
+        "width": 1,
+        "byte_order": "big",
+        "multiply": 0.75,
+        "add": -48,
+        "unit": "degC",
+        "reference": "010F",
+        "confidence": "strong empirical candidate"
+      },
+      {
+        "name": "throttle_position",
+        "offset": 23,
+        "width": 1,
+        "byte_order": "big",
+        "multiply": 0.39215686274509803,
+        "add": 0,
+        "unit": "%",
+        "reference": "0111",
+        "confidence": "empirical candidate; limited throttle range"
+      },
+      {
+        "name": "manifold_absolute_pressure",
+        "offset": 14,
+        "width": 2,
+        "byte_order": "little",
+        "multiply": 0.00390625,
+        "add": 0,
+        "unit": "kPa",
+        "reference": "010B",
+        "confidence": "provisional; byte width and fractional resolution ambiguous",
+        "alternative": "data[15] kPa also closely matches the available integer reference"
+      }
+    ],
+    "2104": [
+      {
+        "name": "long_term_fuel_trim_bank_1",
+        "offset": 13,
+        "width": 1,
+        "byte_order": "big",
+        "multiply": 0.78125,
+        "add": -100,
+        "unit": "%",
+        "reference": "0107",
+        "confidence": "strong empirical candidate; exact agreement in captured comparisons"
+      },
+      {
+        "name": "short_term_fuel_trim_bank_1",
+        "offset": 5,
+        "width": 1,
+        "byte_order": "big",
+        "multiply": 0.78125,
+        "add": -100,
+        "unit": "%",
+        "reference": "0106",
+        "confidence": "provisional; dynamic trim and sequential timing produce disagreement"
+      }
+    ],
+    "21A0": [
+      {
+        "name": "engine_speed_from_transmission",
+        "offset": 4,
+        "width": 2,
+        "byte_order": "little",
+        "multiply": 0.25,
+        "add": 0,
+        "unit": "rpm",
+        "reference": "010C",
+        "confidence": "empirical candidate; sequential readings and two similar RPM channels remain ambiguous",
+        "alternative": "little-endian data[8:10]/4 also tracks engine RPM; channel identity is unresolved"
+      }
+    ]
+  }
+}

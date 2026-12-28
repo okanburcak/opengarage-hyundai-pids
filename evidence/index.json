@@ -1,0 +1,47 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "captures": [
+    {
+      "file": "captures/capture-01.json",
+      "capture_label": "lpg",
+      "recorded_at": "2026-12-20T17:49:58.790365+03:00",
+      "exclusive_ownership_checked": false
+    },
+    {
+      "file": "captures/capture-02.json",
+      "capture_label": "petrol",
+      "recorded_at": "2026-12-20T17:49:24.587072+03:00",
+      "exclusive_ownership_checked": false
+    },
+    {
+      "file": "captures/capture-03.json",
+      "capture_label": "petrol-warm",
+      "recorded_at": "2026-12-20T18:05:54.538432+03:00",
+      "exclusive_ownership_checked": false
+    },
+    {
+      "file": "captures/capture-04.json",
+      "capture_label": "2009-petrol",
+      "recorded_at": "2026-12-28T20:54:34.912808+03:00",
+      "exclusive_ownership_checked": false
+    },
+    {
+      "file": "captures/capture-05.json",
+      "capture_label": "validation-current-condition-unconfirmed",
+      "recorded_at": "2026-12-28T21:20:36.375706+03:00",
+      "exclusive_ownership_checked": true
+    },
+    {
+      "file": "captures/capture-06.json",
+      "capture_label": "validation-extended-current-condition",
+      "recorded_at": "2026-12-28T21:21:38.028201+03:00",
+      "exclusive_ownership_checked": true
+    },
+    {
+      "file": "captures/capture-07.json",
+      "capture_label": "validation-independent-trim-validation",
+      "recorded_at": "2026-12-28T21:22:37.329842+03:00",
+      "exclusive_ownership_checked": true
+    }
+  ]
+}

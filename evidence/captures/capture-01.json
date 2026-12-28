@@ -1,0 +1,2101 @@
+{
+  "started_at": "2026-12-20T17:49:58.790365+03:00",
+  "ended_at": "2026-12-20T17:50:11.354576+03:00",
+  "label": "lpg",
+  "error": null,
+  "protocol": "A6",
+  "manufacturer_values_decoded": false,
+  "exchanges": [
+    {
+      "timestamp": "2026-12-20T17:49:58.790554+03:00",
+      "elapsed_seconds": 0.0,
+      "command": "ATZ",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATZ\r\r\rELM327 v2.3\r\r>",
+      "raw_bytes_hex": "41545a0d0d0d454c4d3332372076322e330d0d3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:00.043105+03:00",
+      "elapsed_seconds": 1.253,
+      "command": "ATE1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATE1\rOK\r\r>",
+      "raw_bytes_hex": "415445310d4f4b0d0d3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:00.204992+03:00",
+      "elapsed_seconds": 1.415,
+      "command": "ATL1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATL1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544c310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:00.291752+03:00",
+      "elapsed_seconds": 1.502,
+      "command": "ATH1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATH1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415448310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:00.371774+03:00",
+      "elapsed_seconds": 1.582,
+      "command": "ATSP0",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSP0\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41545350300d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:00.451891+03:00",
+      "elapsed_seconds": 1.662,
+      "command": "0100",
+      "target_ecu": null,
+      "cycle": null,
+      "role": "protocol discovery",
+      "raw_text": "0100\rSEARCHING...\r\n7E9 06 41 00 88 18 80 13 \r\n7E8 06 41 00 BE 3E B8 13 \r\n\r\n>",
+      "raw_bytes_hex": "303130300d534541524348494e472e2e2e0d0a374539203036203431203030203838203138203830203133200d0a374538203036203431203030204245203345204238203133200d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:00.680008+03:00",
+      "elapsed_seconds": 1.89,
+      "command": "ATDPN",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATDPN\rA6\r\n\r\n>",
+      "raw_bytes_hex": "415444504e0d41360d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:00.735998+03:00",
+      "elapsed_seconds": 1.946,
+      "command": "ATCAF1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCAF1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "4154434146310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:00.829982+03:00",
+      "elapsed_seconds": 2.04,
+      "command": "ATCFC1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCFC1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "4154434643310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:00.880561+03:00",
+      "elapsed_seconds": 2.091,
+      "command": "ATSH7E0",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7E0\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483745300d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:00.932740+03:00",
+      "elapsed_seconds": 2.143,
+      "command": "ATCRA7E8",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCRA7E8\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544352413745380d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:00.986692+03:00",
+      "elapsed_seconds": 2.197,
+      "command": "0100",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": "engine supported PIDs",
+      "raw_text": "0100\r7E8 06 41 00 BE 3E B8 13 \r\n\r\n>",
+      "raw_bytes_hex": "303130300d374538203036203431203030204245203345204238203133200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 00 BE 3E B8 13"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 6,
+        "payload_hex": "41 00 BE 3E B8 13",
+        "support_bitmap_hex": "BE3EB813"
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:01.185228+03:00",
+      "elapsed_seconds": 2.395,
+      "command": "06A0",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": "Mode 06 supported monitors",
+      "raw_text": "06A0\r7E8 06 46 A0 78 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641300d374538203036203436204130203738203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A0 78 00 00 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 6,
+        "payload_hex": "46 A0 78 00 00 00",
+        "support_bitmap_hex": "78000000"
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:01.384890+03:00",
+      "elapsed_seconds": 2.595,
+      "command": "ATSH7E0",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7E0\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483745300d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:01.436007+03:00",
+      "elapsed_seconds": 2.646,
+      "command": "ATCRA7E8",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCRA7E8\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544352413745380d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:01.486920+03:00",
+      "elapsed_seconds": 2.697,
+      "command": "0101",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0101\r7E8 06 41 01 00 07 61 61 \r\n\r\n>",
+      "raw_bytes_hex": "303130310d374538203036203431203031203030203037203631203631200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 01 00 07 61 61"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 6,
+        "payload_hex": "41 01 00 07 61 61",
+        "standard": {
+          "name": "Monitor status",
+          "raw_data_hex": "00 07 61 61",
+          "mil_on": false,
+          "dtc_count": 0
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:01.639961+03:00",
+      "elapsed_seconds": 2.85,
+      "command": "0103",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0103\r7E8 04 41 03 02 00 \r\n\r\n>",
+      "raw_bytes_hex": "303130330d374538203034203431203033203032203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 03 02 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 03 02 00",
+        "standard": {
+          "name": "Fuel system status bytes",
+          "raw_data_hex": "02 00"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:01.812214+03:00",
+      "elapsed_seconds": 3.022,
+      "command": "0104",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0104\r7E8 03 41 04 43 \r\n\r\n>",
+      "raw_bytes_hex": "303130340d374538203033203431203034203433200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 04 43"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 04 43",
+        "standard": {
+          "name": "Engine load",
+          "value": 26.27451,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:01.944241+03:00",
+      "elapsed_seconds": 3.154,
+      "command": "0105",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0105\r7E8 03 41 05 62 \r\n\r\n>",
+      "raw_bytes_hex": "303130350d374538203033203431203035203632200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 05 62"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 05 62",
+        "standard": {
+          "name": "Coolant temperature",
+          "value": 58,
+          "unit": "degC"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:02.068262+03:00",
+      "elapsed_seconds": 3.278,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0106\r7E8 03 41 06 83 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203833200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 83"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 83",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 2.34375,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:02.203317+03:00",
+      "elapsed_seconds": 3.413,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0107\r7E8 03 41 07 73 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203733200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 73"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 73",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": -10.15625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:02.333828+03:00",
+      "elapsed_seconds": 3.544,
+      "command": "010B",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010B\r7E8 03 41 0B 23 \r\n\r\n>",
+      "raw_bytes_hex": "303130420d374538203033203431203042203233200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0B 23"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0B 23",
+        "standard": {
+          "name": "Manifold absolute pressure",
+          "value": 35,
+          "unit": "kPa"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:02.512356+03:00",
+      "elapsed_seconds": 3.722,
+      "command": "010C",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010C\r7E8 04 41 0C 21 1B \r\n\r\n>",
+      "raw_bytes_hex": "303130430d374538203034203431203043203231203142200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0C 21 1B"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 0C 21 1B",
+        "standard": {
+          "name": "Engine speed",
+          "value": 2118.75,
+          "unit": "rpm"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:02.657813+03:00",
+      "elapsed_seconds": 3.868,
+      "command": "010D",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010D\r7E8 03 41 0D 00 \r\n\r\n>",
+      "raw_bytes_hex": "303130440d374538203033203431203044203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0D 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0D 00",
+        "standard": {
+          "name": "Vehicle speed",
+          "value": 0,
+          "unit": "km/h"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:02.785306+03:00",
+      "elapsed_seconds": 3.995,
+      "command": "010F",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010F\r7E8 03 41 0F 41 \r\n\r\n>",
+      "raw_bytes_hex": "303130460d374538203033203431203046203431200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0F 41"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0F 41",
+        "standard": {
+          "name": "Intake air temperature",
+          "value": 25,
+          "unit": "degC"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:02.923677+03:00",
+      "elapsed_seconds": 4.134,
+      "command": "0111",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0111\r7E8 03 41 11 1E \r\n\r\n>",
+      "raw_bytes_hex": "303131310d374538203033203431203131203145200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 11 1E"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 11 1E",
+        "standard": {
+          "name": "Throttle position",
+          "value": 11.76471,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:03.055965+03:00",
+      "elapsed_seconds": 4.266,
+      "command": "0114",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0114\r7E8 04 41 14 94 85 \r\n\r\n>",
+      "raw_bytes_hex": "303131340d374538203034203431203134203934203835200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 14 94 85"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 14 94 85",
+        "standard": {
+          "name": "Upstream O2 voltage",
+          "value": 0.74,
+          "unit": "V",
+          "trim_byte_hex": "85"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:03.193373+03:00",
+      "elapsed_seconds": 4.403,
+      "command": "0115",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0115\r7E8 04 41 15 5E FF \r\n\r\n>",
+      "raw_bytes_hex": "303131350d374538203034203431203135203545204646200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 15 5E FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 15 5E FF",
+        "standard": {
+          "name": "Downstream O2 voltage",
+          "value": 0.47,
+          "unit": "V",
+          "trim_byte_hex": "FF"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:03.317188+03:00",
+      "elapsed_seconds": 4.527,
+      "command": "2101",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "experimental Hyundai engine block",
+      "raw_text": "2101\r7E8 10 0F 61 01 FF 80 00 00 \r\n7E8 21 23 00 01 40 70 91 F0 \r\n7E8 22 05 02 00 00 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130310d374538203130203046203631203031204646203830203030203030200d0a374538203231203233203030203031203430203730203931204630200d0a374538203232203035203032203030203030203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 01 FF 80 00 00 23 00 01 40 70 91 F0 05 02"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 15,
+        "payload_hex": "61 01 FF 80 00 00 23 00 01 40 70 91 F0 05 02",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:03.430357+03:00",
+      "elapsed_seconds": 4.64,
+      "command": "2102",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "experimental Hyundai engine block",
+      "raw_text": "2102\r7E8 10 3C 61 02 0F FF E7 F0 \r\n7E8 21 00 00 00 00 00 00 00 \r\n7E8 22 00 1C 01 FA 22 BB 03 \r\n7E8 23 56 5B F7 07 00 1E 0A \r\n7E8 24 E8 13 35 3F 97 00 8D \r\n7E8 25 6D 62 00 00 00 00 00 \r\n7E8 26 00 00 00 4F 03 4C 03 \r\n7E8 27 52 03 49 03 00 00 00 \r\n7E8 28 00 00 00 00 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130320d374538203130203343203631203032203046204646204537204630200d0a374538203231203030203030203030203030203030203030203030200d0a374538203232203030203143203031204641203232204242203033200d0a374538203233203536203542204637203037203030203145203041200d0a374538203234204538203133203335203346203937203030203844200d0a374538203235203644203632203030203030203030203030203030200d0a374538203236203030203030203030203446203033203443203033200d0a374538203237203532203033203439203033203030203030203030200d0a374538203238203030203030203030203030203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 02 0F FF E7 F0 00 00 00 00 00 00 00 00 1C 01 FA 22 BB 03 56 5B F7 07 00 1E 0A E8 13 35 3F 97 00 8D 6D 62 00 00 00 00 00 00 00 00 4F 03 4C 03 52 03 49 03 00 00 00 00 00 00 00 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 60,
+        "payload_hex": "61 02 0F FF E7 F0 00 00 00 00 00 00 00 00 1C 01 FA 22 BB 03 56 5B F7 07 00 1E 0A E8 13 35 3F 97 00 8D 6D 62 00 00 00 00 00 00 00 00 4F 03 4C 03 52 03 49 03 00 00 00 00 00 00 00 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:03.555187+03:00",
+      "elapsed_seconds": 4.765,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "experimental Hyundai engine block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 CF 87 00 00 08 00 00 \r\n7E8 22 00 8D 73 00 00 E5 04 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 00 00 58 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204346203837203030203030203038203030203030200d0a374538203232203030203844203733203030203030204535203034200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203030203030203538203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF CF 87 00 00 08 00 00 00 8D 73 00 00 E5 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 58 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF CF 87 00 00 08 00 00 00 8D 73 00 00 E5 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 58 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:03.676404+03:00",
+      "elapsed_seconds": 4.886,
+      "command": "210D",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "experimental Hyundai misfire block",
+      "raw_text": "210D\r7E8 03 7F 21 12 \r\n\r\n>",
+      "raw_bytes_hex": "323130440d374538203033203746203231203132200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "7F 21 12"
+        ],
+        "framing_issues": [],
+        "status": "negative_response",
+        "negative_response_codes_hex": [
+          "12"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:03.762793+03:00",
+      "elapsed_seconds": 4.973,
+      "command": "06A2",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A2\r7E8 10 13 46 A2 0B 24 00 00 \r\n7E8 21 00 00 FF FF A2 0C 24 \r\n7E8 22 00 00 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641320d374538203130203133203436204132203042203234203030203030200d0a374538203231203030203030204646204646204132203043203234200d0a374538203232203030203030203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A2 0B 24 00 00 00 00 FF FF A2 0C 24 00 00 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A2 0B 24 00 00 00 00 FF FF A2 0C 24 00 00 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:03.846128+03:00",
+      "elapsed_seconds": 5.056,
+      "command": "06A3",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A3\r7E8 10 13 46 A3 0B 24 00 00 \r\n7E8 21 00 00 FF FF A3 0C 24 \r\n7E8 22 00 04 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641330d374538203130203133203436204133203042203234203030203030200d0a374538203231203030203030204646204646204133203043203234200d0a374538203232203030203034203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A3 0B 24 00 00 00 00 FF FF A3 0C 24 00 04 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A3 0B 24 00 00 00 00 FF FF A3 0C 24 00 04 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:03.933542+03:00",
+      "elapsed_seconds": 5.144,
+      "command": "06A4",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A4\r7E8 10 13 46 A4 0B 24 00 28 \r\n7E8 21 00 00 FF FF A4 0C 24 \r\n7E8 22 00 08 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641340d374538203130203133203436204134203042203234203030203238200d0a374538203231203030203030204646204646204134203043203234200d0a374538203232203030203038203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A4 0B 24 00 28 00 00 FF FF A4 0C 24 00 08 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A4 0B 24 00 28 00 00 FF FF A4 0C 24 00 08 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:04.025637+03:00",
+      "elapsed_seconds": 5.236,
+      "command": "06A5",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A5\r7E8 10 13 46 A5 0B 24 00 00 \r\n7E8 21 00 00 FF FF A5 0C 24 \r\n7E8 22 00 00 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641350d374538203130203133203436204135203042203234203030203030200d0a374538203231203030203030204646204646204135203043203234200d0a374538203232203030203030203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A5 0B 24 00 00 00 00 FF FF A5 0C 24 00 00 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A5 0B 24 00 00 00 00 FF FF A5 0C 24 00 00 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:04.113724+03:00",
+      "elapsed_seconds": 5.324,
+      "command": "010C",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference after engine blocks",
+      "raw_text": "010C\r7E8 04 41 0C 21 DD \r\n\r\n>",
+      "raw_bytes_hex": "303130430d374538203034203431203043203231204444200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0C 21 DD"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 0C 21 DD",
+        "standard": {
+          "name": "Engine speed",
+          "value": 2167.25,
+          "unit": "rpm"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:04.192345+03:00",
+      "elapsed_seconds": 5.402,
+      "command": "0105",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "standard reference after engine blocks",
+      "raw_text": "0105\r7E8 03 41 05 63 \r\n\r\n>",
+      "raw_bytes_hex": "303130350d374538203033203431203035203633200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 05 63"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 05 63",
+        "standard": {
+          "name": "Coolant temperature",
+          "value": 59,
+          "unit": "degC"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:04.260690+03:00",
+      "elapsed_seconds": 5.471,
+      "command": "ATSH7E1",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7E1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483745310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:04.276818+03:00",
+      "elapsed_seconds": 5.487,
+      "command": "ATCRA7E9",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCRA7E9\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544352413745390d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:04.293123+03:00",
+      "elapsed_seconds": 5.503,
+      "command": "21A0",
+      "target_ecu": "7E9",
+      "cycle": 1,
+      "role": "experimental Hyundai transmission block",
+      "raw_text": "21A0\r7E9 10 2E 61 A0 7F 70 44 DE \r\n7E9 21 9C 21 00 0C 64 21 00 \r\n7E9 22 00 00 38 08 00 00 00 \r\n7E9 23 00 00 00 FE FE 00 00 \r\n7E9 24 00 FF 00 00 00 D2 00 \r\n7E9 25 00 46 00 00 00 01 00 \r\n7E9 26 3C 00 03 3F 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323141300d374539203130203245203631204130203746203730203434204445200d0a374539203231203943203231203030203043203634203231203030200d0a374539203232203030203030203338203038203030203030203030200d0a374539203233203030203030203030204645204645203030203030200d0a374539203234203030204646203030203030203030204432203030200d0a374539203235203030203436203030203030203030203031203030200d0a374539203236203343203030203033203346203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E9",
+        "payloads_hex": [
+          "61 A0 7F 70 44 DE 9C 21 00 0C 64 21 00 00 00 38 08 00 00 00 00 00 00 FE FE 00 00 00 FF 00 00 00 D2 00 00 46 00 00 00 01 00 3C 00 03 3F 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 46,
+        "payload_hex": "61 A0 7F 70 44 DE 9C 21 00 0C 64 21 00 00 00 38 08 00 00 00 00 00 00 FE FE 00 00 00 FF 00 00 00 D2 00 00 46 00 00 00 01 00 3C 00 03 3F 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:05.432239+03:00",
+      "elapsed_seconds": 6.642,
+      "command": "ATSH7E0",
+      "target_ecu": "7E9",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7E0\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483745300d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:05.459095+03:00",
+      "elapsed_seconds": 6.669,
+      "command": "ATCRA7E8",
+      "target_ecu": "7E9",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCRA7E8\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544352413745380d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:05.473971+03:00",
+      "elapsed_seconds": 6.684,
+      "command": "0101",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0101\r7E8 06 41 01 00 07 61 61 \r\n\r\n>",
+      "raw_bytes_hex": "303130310d374538203036203431203031203030203037203631203631200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 01 00 07 61 61"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 6,
+        "payload_hex": "41 01 00 07 61 61",
+        "standard": {
+          "name": "Monitor status",
+          "raw_data_hex": "00 07 61 61",
+          "mil_on": false,
+          "dtc_count": 0
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:05.550568+03:00",
+      "elapsed_seconds": 6.761,
+      "command": "0103",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0103\r7E8 04 41 03 02 00 \r\n\r\n>",
+      "raw_bytes_hex": "303130330d374538203034203431203033203032203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 03 02 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 03 02 00",
+        "standard": {
+          "name": "Fuel system status bytes",
+          "raw_data_hex": "02 00"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:05.621026+03:00",
+      "elapsed_seconds": 6.831,
+      "command": "0104",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0104\r7E8 03 41 04 43 \r\n\r\n>",
+      "raw_bytes_hex": "303130340d374538203033203431203034203433200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 04 43"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 04 43",
+        "standard": {
+          "name": "Engine load",
+          "value": 26.27451,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:05.691701+03:00",
+      "elapsed_seconds": 6.902,
+      "command": "0105",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0105\r7E8 03 41 05 64 \r\n\r\n>",
+      "raw_bytes_hex": "303130350d374538203033203431203035203634200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 05 64"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 05 64",
+        "standard": {
+          "name": "Coolant temperature",
+          "value": 60,
+          "unit": "degC"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:05.761523+03:00",
+      "elapsed_seconds": 6.972,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0106\r7E8 03 41 06 84 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203834200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 84"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 84",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 3.125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:05.836276+03:00",
+      "elapsed_seconds": 7.046,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0107\r7E8 03 41 07 73 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203733200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 73"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 73",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": -10.15625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:06.023899+03:00",
+      "elapsed_seconds": 7.234,
+      "command": "010B",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010B\r7E8 03 41 0B 23 \r\n\r\n>",
+      "raw_bytes_hex": "303130420d374538203033203431203042203233200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0B 23"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0B 23",
+        "standard": {
+          "name": "Manifold absolute pressure",
+          "value": 35,
+          "unit": "kPa"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:06.188878+03:00",
+      "elapsed_seconds": 7.399,
+      "command": "010C",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010C\r7E8 04 41 0C 21 41 \r\n\r\n>",
+      "raw_bytes_hex": "303130430d374538203034203431203043203231203431200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0C 21 41"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 0C 21 41",
+        "standard": {
+          "name": "Engine speed",
+          "value": 2128.25,
+          "unit": "rpm"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:06.278868+03:00",
+      "elapsed_seconds": 7.489,
+      "command": "010D",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010D\r7E8 03 41 0D 00 \r\n\r\n>",
+      "raw_bytes_hex": "303130440d374538203033203431203044203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0D 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0D 00",
+        "standard": {
+          "name": "Vehicle speed",
+          "value": 0,
+          "unit": "km/h"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:06.387134+03:00",
+      "elapsed_seconds": 7.597,
+      "command": "010F",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010F\r7E8 03 41 0F 41 \r\n\r\n>",
+      "raw_bytes_hex": "303130460d374538203033203431203046203431200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0F 41"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0F 41",
+        "standard": {
+          "name": "Intake air temperature",
+          "value": 25,
+          "unit": "degC"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:06.492094+03:00",
+      "elapsed_seconds": 7.702,
+      "command": "0111",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0111\r7E8 03 41 11 1E \r\n\r\n>",
+      "raw_bytes_hex": "303131310d374538203033203431203131203145200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 11 1E"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 11 1E",
+        "standard": {
+          "name": "Throttle position",
+          "value": 11.76471,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:06.646483+03:00",
+      "elapsed_seconds": 7.857,
+      "command": "0114",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0114\r7E8 04 41 14 91 82 \r\n\r\n>",
+      "raw_bytes_hex": "303131340d374538203034203431203134203931203832200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 14 91 82"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 14 91 82",
+        "standard": {
+          "name": "Upstream O2 voltage",
+          "value": 0.725,
+          "unit": "V",
+          "trim_byte_hex": "82"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:06.795217+03:00",
+      "elapsed_seconds": 8.005,
+      "command": "0115",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0115\r7E8 04 41 15 5E FF \r\n\r\n>",
+      "raw_bytes_hex": "303131350d374538203034203431203135203545204646200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 15 5E FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 15 5E FF",
+        "standard": {
+          "name": "Downstream O2 voltage",
+          "value": 0.47,
+          "unit": "V",
+          "trim_byte_hex": "FF"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:06.896643+03:00",
+      "elapsed_seconds": 8.107,
+      "command": "2101",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "experimental Hyundai engine block",
+      "raw_text": "2101\r7E8 10 0F 61 01 FF 80 00 00 \r\n7E8 21 23 00 01 40 70 91 F0 \r\n7E8 22 04 02 00 00 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130310d374538203130203046203631203031204646203830203030203030200d0a374538203231203233203030203031203430203730203931204630200d0a374538203232203034203032203030203030203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 01 FF 80 00 00 23 00 01 40 70 91 F0 04 02"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 15,
+        "payload_hex": "61 01 FF 80 00 00 23 00 01 40 70 91 F0 04 02",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:06.998004+03:00",
+      "elapsed_seconds": 8.208,
+      "command": "2102",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "experimental Hyundai engine block",
+      "raw_text": "2102\r7E8 10 3C 61 02 0F FF E7 F0 \r\n7E8 21 00 00 00 00 00 00 00 \r\n7E8 22 00 1D 01 86 23 C4 03 \r\n7E8 23 F9 5B 1B 08 00 1E 0A \r\n7E8 24 E8 13 34 3F 96 00 8F \r\n7E8 25 6D 62 00 00 00 00 00 \r\n7E8 26 00 00 00 4B 03 48 03 \r\n7E8 27 4E 03 44 03 00 00 00 \r\n7E8 28 00 00 00 00 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130320d374538203130203343203631203032203046204646204537204630200d0a374538203231203030203030203030203030203030203030203030200d0a374538203232203030203144203031203836203233204334203033200d0a374538203233204639203542203142203038203030203145203041200d0a374538203234204538203133203334203346203936203030203846200d0a374538203235203644203632203030203030203030203030203030200d0a374538203236203030203030203030203442203033203438203033200d0a374538203237203445203033203434203033203030203030203030200d0a374538203238203030203030203030203030203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 02 0F FF E7 F0 00 00 00 00 00 00 00 00 1D 01 86 23 C4 03 F9 5B 1B 08 00 1E 0A E8 13 34 3F 96 00 8F 6D 62 00 00 00 00 00 00 00 00 4B 03 48 03 4E 03 44 03 00 00 00 00 00 00 00 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 60,
+        "payload_hex": "61 02 0F FF E7 F0 00 00 00 00 00 00 00 00 1D 01 86 23 C4 03 F9 5B 1B 08 00 1E 0A E8 13 34 3F 96 00 8F 6D 62 00 00 00 00 00 00 00 00 4B 03 48 03 4E 03 44 03 00 00 00 00 00 00 00 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:07.150717+03:00",
+      "elapsed_seconds": 8.361,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "experimental Hyundai engine block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 3F 86 00 00 08 00 00 \r\n7E8 22 00 8D 73 00 00 E5 04 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 00 00 59 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203346203836203030203030203038203030203030200d0a374538203232203030203844203733203030203030204535203034200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203030203030203539203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 3F 86 00 00 08 00 00 00 8D 73 00 00 E5 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 59 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 3F 86 00 00 08 00 00 00 8D 73 00 00 E5 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 59 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:07.301767+03:00",
+      "elapsed_seconds": 8.512,
+      "command": "210D",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "experimental Hyundai misfire block",
+      "raw_text": "210D\r7E8 03 7F 21 12 \r\n\r\n>",
+      "raw_bytes_hex": "323130440d374538203033203746203231203132200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "7F 21 12"
+        ],
+        "framing_issues": [],
+        "status": "negative_response",
+        "negative_response_codes_hex": [
+          "12"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:07.452582+03:00",
+      "elapsed_seconds": 8.663,
+      "command": "06A2",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A2\r7E8 10 13 46 A2 0B 24 00 00 \r\n7E8 21 00 00 FF FF A2 0C 24 \r\n7E8 22 00 00 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641320d374538203130203133203436204132203042203234203030203030200d0a374538203231203030203030204646204646204132203043203234200d0a374538203232203030203030203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A2 0B 24 00 00 00 00 FF FF A2 0C 24 00 00 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A2 0B 24 00 00 00 00 FF FF A2 0C 24 00 00 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:07.555419+03:00",
+      "elapsed_seconds": 8.765,
+      "command": "06A3",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A3\r7E8 10 13 46 A3 0B 24 00 00 \r\n7E8 21 00 00 FF FF A3 0C 24 \r\n7E8 22 00 04 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641330d374538203130203133203436204133203042203234203030203030200d0a374538203231203030203030204646204646204133203043203234200d0a374538203232203030203034203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A3 0B 24 00 00 00 00 FF FF A3 0C 24 00 04 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A3 0B 24 00 00 00 00 FF FF A3 0C 24 00 04 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:07.643060+03:00",
+      "elapsed_seconds": 8.853,
+      "command": "06A4",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A4\r7E8 10 13 46 A4 0B 24 00 28 \r\n7E8 21 00 00 FF FF A4 0C 24 \r\n7E8 22 00 08 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641340d374538203130203133203436204134203042203234203030203238200d0a374538203231203030203030204646204646204134203043203234200d0a374538203232203030203038203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A4 0B 24 00 28 00 00 FF FF A4 0C 24 00 08 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A4 0B 24 00 28 00 00 FF FF A4 0C 24 00 08 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:07.742229+03:00",
+      "elapsed_seconds": 8.952,
+      "command": "06A5",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A5\r7E8 10 13 46 A5 0B 24 00 00 \r\n7E8 21 00 00 FF FF A5 0C 24 \r\n7E8 22 00 00 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641350d374538203130203133203436204135203042203234203030203030200d0a374538203231203030203030204646204646204135203043203234200d0a374538203232203030203030203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A5 0B 24 00 00 00 00 FF FF A5 0C 24 00 00 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A5 0B 24 00 00 00 00 FF FF A5 0C 24 00 00 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:07.843671+03:00",
+      "elapsed_seconds": 9.054,
+      "command": "010C",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference after engine blocks",
+      "raw_text": "010C\r7E8 04 41 0C 21 6B \r\n\r\n>",
+      "raw_bytes_hex": "303130430d374538203034203431203043203231203642200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0C 21 6B"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 0C 21 6B",
+        "standard": {
+          "name": "Engine speed",
+          "value": 2138.75,
+          "unit": "rpm"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:07.923493+03:00",
+      "elapsed_seconds": 9.133,
+      "command": "0105",
+      "target_ecu": "7E8",
+      "cycle": 2,
+      "role": "standard reference after engine blocks",
+      "raw_text": "0105\r7E8 03 41 05 64 \r\n\r\n>",
+      "raw_bytes_hex": "303130350d374538203033203431203035203634200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 05 64"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 05 64",
+        "standard": {
+          "name": "Coolant temperature",
+          "value": 60,
+          "unit": "degC"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:08.001562+03:00",
+      "elapsed_seconds": 9.212,
+      "command": "ATSH7E1",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7E1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483745310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:08.016363+03:00",
+      "elapsed_seconds": 9.226,
+      "command": "ATCRA7E9",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCRA7E9\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544352413745390d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:08.048673+03:00",
+      "elapsed_seconds": 9.259,
+      "command": "21A0",
+      "target_ecu": "7E9",
+      "cycle": 2,
+      "role": "experimental Hyundai transmission block",
+      "raw_text": "21A0\r7E9 10 2E 61 A0 7F 70 44 DE \r\n7E9 21 5C 21 00 0C 00 21 00 \r\n7E9 22 00 00 5C 08 00 00 00 \r\n7E9 23 00 00 00 FE FE 00 00 \r\n7E9 24 00 FF 00 00 00 D2 00 \r\n7E9 25 00 46 00 00 00 01 00 \r\n7E9 26 3C 00 03 3F 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323141300d374539203130203245203631204130203746203730203434204445200d0a374539203231203543203231203030203043203030203231203030200d0a374539203232203030203030203543203038203030203030203030200d0a374539203233203030203030203030204645204645203030203030200d0a374539203234203030204646203030203030203030204432203030200d0a374539203235203030203436203030203030203030203031203030200d0a374539203236203343203030203033203346203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E9",
+        "payloads_hex": [
+          "61 A0 7F 70 44 DE 5C 21 00 0C 00 21 00 00 00 5C 08 00 00 00 00 00 00 FE FE 00 00 00 FF 00 00 00 D2 00 00 46 00 00 00 01 00 3C 00 03 3F 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 46,
+        "payload_hex": "61 A0 7F 70 44 DE 5C 21 00 0C 00 21 00 00 00 5C 08 00 00 00 00 00 00 FE FE 00 00 00 FF 00 00 00 D2 00 00 46 00 00 00 01 00 3C 00 03 3F 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.196521+03:00",
+      "elapsed_seconds": 10.406,
+      "command": "ATSH7E0",
+      "target_ecu": "7E9",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7E0\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483745300d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.220288+03:00",
+      "elapsed_seconds": 10.43,
+      "command": "ATCRA7E8",
+      "target_ecu": "7E9",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCRA7E8\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544352413745380d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.236099+03:00",
+      "elapsed_seconds": 10.446,
+      "command": "0101",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0101\r7E8 06 41 01 00 07 61 61 \r\n\r\n>",
+      "raw_bytes_hex": "303130310d374538203036203431203031203030203037203631203631200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 01 00 07 61 61"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 6,
+        "payload_hex": "41 01 00 07 61 61",
+        "standard": {
+          "name": "Monitor status",
+          "raw_data_hex": "00 07 61 61",
+          "mil_on": false,
+          "dtc_count": 0
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.312113+03:00",
+      "elapsed_seconds": 10.522,
+      "command": "0103",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0103\r7E8 04 41 03 02 00 \r\n\r\n>",
+      "raw_bytes_hex": "303130330d374538203034203431203033203032203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 03 02 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 03 02 00",
+        "standard": {
+          "name": "Fuel system status bytes",
+          "raw_data_hex": "02 00"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.395308+03:00",
+      "elapsed_seconds": 10.605,
+      "command": "0104",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0104\r7E8 03 41 04 43 \r\n\r\n>",
+      "raw_bytes_hex": "303130340d374538203033203431203034203433200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 04 43"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 04 43",
+        "standard": {
+          "name": "Engine load",
+          "value": 26.27451,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.470237+03:00",
+      "elapsed_seconds": 10.68,
+      "command": "0105",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0105\r7E8 03 41 05 64 \r\n\r\n>",
+      "raw_bytes_hex": "303130350d374538203033203431203035203634200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 05 64"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 05 64",
+        "standard": {
+          "name": "Coolant temperature",
+          "value": 60,
+          "unit": "degC"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.541324+03:00",
+      "elapsed_seconds": 10.751,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0106\r7E8 03 41 06 85 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203835200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 85"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 85",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 3.90625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.611425+03:00",
+      "elapsed_seconds": 10.821,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0107\r7E8 03 41 07 73 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203733200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 73"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 73",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": -10.15625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.681554+03:00",
+      "elapsed_seconds": 10.891,
+      "command": "010B",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010B\r7E8 03 41 0B 23 \r\n\r\n>",
+      "raw_bytes_hex": "303130420d374538203033203431203042203233200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0B 23"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0B 23",
+        "standard": {
+          "name": "Manifold absolute pressure",
+          "value": 35,
+          "unit": "kPa"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.755460+03:00",
+      "elapsed_seconds": 10.965,
+      "command": "010C",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010C\r7E8 04 41 0C 21 2B \r\n\r\n>",
+      "raw_bytes_hex": "303130430d374538203034203431203043203231203242200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0C 21 2B"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 0C 21 2B",
+        "standard": {
+          "name": "Engine speed",
+          "value": 2122.75,
+          "unit": "rpm"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.840701+03:00",
+      "elapsed_seconds": 11.051,
+      "command": "010D",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010D\r7E8 03 41 0D 00 \r\n\r\n>",
+      "raw_bytes_hex": "303130440d374538203033203431203044203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0D 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0D 00",
+        "standard": {
+          "name": "Vehicle speed",
+          "value": 0,
+          "unit": "km/h"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:09.920738+03:00",
+      "elapsed_seconds": 11.131,
+      "command": "010F",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "010F\r7E8 03 41 0F 42 \r\n\r\n>",
+      "raw_bytes_hex": "303130460d374538203033203431203046203432200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0F 42"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0F 42",
+        "standard": {
+          "name": "Intake air temperature",
+          "value": 26,
+          "unit": "degC"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.005521+03:00",
+      "elapsed_seconds": 11.215,
+      "command": "0111",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0111\r7E8 03 41 11 1E \r\n\r\n>",
+      "raw_bytes_hex": "303131310d374538203033203431203131203145200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 11 1E"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 11 1E",
+        "standard": {
+          "name": "Throttle position",
+          "value": 11.76471,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.080768+03:00",
+      "elapsed_seconds": 11.291,
+      "command": "0114",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0114\r7E8 04 41 14 93 82 \r\n\r\n>",
+      "raw_bytes_hex": "303131340d374538203034203431203134203933203832200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 14 93 82"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 14 93 82",
+        "standard": {
+          "name": "Upstream O2 voltage",
+          "value": 0.735,
+          "unit": "V",
+          "trim_byte_hex": "82"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.150412+03:00",
+      "elapsed_seconds": 11.36,
+      "command": "0115",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference before Hyundai blocks",
+      "raw_text": "0115\r7E8 04 41 15 5E FF \r\n\r\n>",
+      "raw_bytes_hex": "303131350d374538203034203431203135203545204646200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 15 5E FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 15 5E FF",
+        "standard": {
+          "name": "Downstream O2 voltage",
+          "value": 0.47,
+          "unit": "V",
+          "trim_byte_hex": "FF"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.222783+03:00",
+      "elapsed_seconds": 11.433,
+      "command": "2101",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "experimental Hyundai engine block",
+      "raw_text": "2101\r7E8 10 0F 61 01 FF 80 00 00 \r\n7E8 21 23 00 01 40 70 91 F0 \r\n7E8 22 05 02 00 00 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130310d374538203130203046203631203031204646203830203030203030200d0a374538203231203233203030203031203430203730203931204630200d0a374538203232203035203032203030203030203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 01 FF 80 00 00 23 00 01 40 70 91 F0 05 02"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 15,
+        "payload_hex": "61 01 FF 80 00 00 23 00 01 40 70 91 F0 05 02",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.306512+03:00",
+      "elapsed_seconds": 11.516,
+      "command": "2102",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "experimental Hyundai engine block",
+      "raw_text": "2102\r7E8 10 3C 61 02 0F FF E7 F0 \r\n7E8 21 00 00 00 00 00 00 00 \r\n7E8 22 00 20 01 8C 23 BE 03 \r\n7E8 23 19 5C 22 08 00 1E 0A \r\n7E8 24 E8 13 34 3F 97 00 8F \r\n7E8 25 6E 62 00 00 00 00 00 \r\n7E8 26 00 00 00 31 03 2E 03 \r\n7E8 27 2E 03 2B 03 00 00 00 \r\n7E8 28 00 00 00 00 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130320d374538203130203343203631203032203046204646204537204630200d0a374538203231203030203030203030203030203030203030203030200d0a374538203232203030203230203031203843203233204245203033200d0a374538203233203139203543203232203038203030203145203041200d0a374538203234204538203133203334203346203937203030203846200d0a374538203235203645203632203030203030203030203030203030200d0a374538203236203030203030203030203331203033203245203033200d0a374538203237203245203033203242203033203030203030203030200d0a374538203238203030203030203030203030203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 02 0F FF E7 F0 00 00 00 00 00 00 00 00 20 01 8C 23 BE 03 19 5C 22 08 00 1E 0A E8 13 34 3F 97 00 8F 6E 62 00 00 00 00 00 00 00 00 31 03 2E 03 2E 03 2B 03 00 00 00 00 00 00 00 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 60,
+        "payload_hex": "61 02 0F FF E7 F0 00 00 00 00 00 00 00 00 20 01 8C 23 BE 03 19 5C 22 08 00 1E 0A E8 13 34 3F 97 00 8F 6E 62 00 00 00 00 00 00 00 00 31 03 2E 03 2E 03 2B 03 00 00 00 00 00 00 00 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.418381+03:00",
+      "elapsed_seconds": 11.628,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "experimental Hyundai engine block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 7A 83 00 00 08 00 00 \r\n7E8 22 00 8D 73 00 00 E5 04 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 00 00 59 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203741203833203030203030203038203030203030200d0a374538203232203030203844203733203030203030204535203034200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203030203030203539203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 7A 83 00 00 08 00 00 00 8D 73 00 00 E5 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 59 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 7A 83 00 00 08 00 00 00 8D 73 00 00 E5 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 59 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.537480+03:00",
+      "elapsed_seconds": 11.747,
+      "command": "210D",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "experimental Hyundai misfire block",
+      "raw_text": "210D\r7E8 03 7F 21 12 \r\n\r\n>",
+      "raw_bytes_hex": "323130440d374538203033203746203231203132200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "7F 21 12"
+        ],
+        "framing_issues": [],
+        "status": "negative_response",
+        "negative_response_codes_hex": [
+          "12"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.630763+03:00",
+      "elapsed_seconds": 11.841,
+      "command": "06A2",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A2\r7E8 10 13 46 A2 0B 24 00 00 \r\n7E8 21 00 00 FF FF A2 0C 24 \r\n7E8 22 00 00 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641320d374538203130203133203436204132203042203234203030203030200d0a374538203231203030203030204646204646204132203043203234200d0a374538203232203030203030203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A2 0B 24 00 00 00 00 FF FF A2 0C 24 00 00 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A2 0B 24 00 00 00 00 FF FF A2 0C 24 00 00 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.715646+03:00",
+      "elapsed_seconds": 11.926,
+      "command": "06A3",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A3\r7E8 10 13 46 A3 0B 24 00 00 \r\n7E8 21 00 00 FF FF A3 0C 24 \r\n7E8 22 00 04 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641330d374538203130203133203436204133203042203234203030203030200d0a374538203231203030203030204646204646204133203043203234200d0a374538203232203030203034203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A3 0B 24 00 00 00 00 FF FF A3 0C 24 00 04 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A3 0B 24 00 00 00 00 FF FF A3 0C 24 00 04 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.808303+03:00",
+      "elapsed_seconds": 12.018,
+      "command": "06A4",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A4\r7E8 10 13 46 A4 0B 24 00 28 \r\n7E8 21 00 00 FF FF A4 0C 24 \r\n7E8 22 00 08 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641340d374538203130203133203436204134203042203234203030203238200d0a374538203231203030203030204646204646204134203043203234200d0a374538203232203030203038203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A4 0B 24 00 28 00 00 FF FF A4 0C 24 00 08 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A4 0B 24 00 28 00 00 FF FF A4 0C 24 00 08 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.897688+03:00",
+      "elapsed_seconds": 12.108,
+      "command": "06A5",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard Mode 06 cylinder monitor, raw only",
+      "raw_text": "06A5\r7E8 10 13 46 A5 0B 24 00 00 \r\n7E8 21 00 00 FF FF A5 0C 24 \r\n7E8 22 00 00 00 00 FF FF 00 \r\n\r\n>",
+      "raw_bytes_hex": "303641350d374538203130203133203436204135203042203234203030203030200d0a374538203231203030203030204646204646204135203043203234200d0a374538203232203030203030203030203030204646204646203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "46 A5 0B 24 00 00 00 00 FF FF A5 0C 24 00 00 00 00 FF FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 19,
+        "payload_hex": "46 A5 0B 24 00 00 00 00 FF FF A5 0C 24 00 00 00 00 FF FF",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:10.993238+03:00",
+      "elapsed_seconds": 12.203,
+      "command": "010C",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference after engine blocks",
+      "raw_text": "010C\r7E8 04 41 0C 21 0A \r\n\r\n>",
+      "raw_bytes_hex": "303130430d374538203034203431203043203231203041200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0C 21 0A"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 0C 21 0A",
+        "standard": {
+          "name": "Engine speed",
+          "value": 2114.5,
+          "unit": "rpm"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:11.061522+03:00",
+      "elapsed_seconds": 12.271,
+      "command": "0105",
+      "target_ecu": "7E8",
+      "cycle": 3,
+      "role": "standard reference after engine blocks",
+      "raw_text": "0105\r7E8 03 41 05 64 \r\n\r\n>",
+      "raw_bytes_hex": "303130350d374538203033203431203035203634200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 05 64"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 05 64",
+        "standard": {
+          "name": "Coolant temperature",
+          "value": 60,
+          "unit": "degC"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:11.146277+03:00",
+      "elapsed_seconds": 12.356,
+      "command": "ATSH7E1",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7E1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483745310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:11.159832+03:00",
+      "elapsed_seconds": 12.37,
+      "command": "ATCRA7E9",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCRA7E9\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544352413745390d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:11.175689+03:00",
+      "elapsed_seconds": 12.386,
+      "command": "21A0",
+      "target_ecu": "7E9",
+      "cycle": 3,
+      "role": "experimental Hyundai transmission block",
+      "raw_text": "21A0\r7E9 10 2E 61 A0 7F 70 44 DE \r\n7E9 21 80 21 00 0C 3C 21 00 \r\n7E9 22 00 00 44 08 00 00 00 \r\n7E9 23 00 00 00 FE FE 00 00 \r\n7E9 24 00 FF 00 00 00 D2 00 \r\n7E9 25 00 46 00 00 00 01 00 \r\n7E9 26 3C 00 03 3F 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323141300d374539203130203245203631204130203746203730203434204445200d0a374539203231203830203231203030203043203343203231203030200d0a374539203232203030203030203434203038203030203030203030200d0a374539203233203030203030203030204645204645203030203030200d0a374539203234203030204646203030203030203030204432203030200d0a374539203235203030203436203030203030203030203031203030200d0a374539203236203343203030203033203346203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E9",
+        "payloads_hex": [
+          "61 A0 7F 70 44 DE 80 21 00 0C 3C 21 00 00 00 44 08 00 00 00 00 00 00 FE FE 00 00 00 FF 00 00 00 D2 00 00 46 00 00 00 01 00 3C 00 03 3F 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 46,
+        "payload_hex": "61 A0 7F 70 44 DE 80 21 00 0C 3C 21 00 00 00 44 08 00 00 00 00 00 00 FE FE 00 00 00 FF 00 00 00 D2 00 00 46 00 00 00 01 00 3C 00 03 3F 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-20T17:50:11.319532+03:00",
+      "elapsed_seconds": 12.53,
+      "command": "ATAR",
+      "target_ecu": "7E9",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATAR\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415441520d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-20T17:50:11.337160+03:00",
+      "elapsed_seconds": 12.547,
+      "command": "ATSH7DF",
+      "target_ecu": "7E9",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7DF\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483744460d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    }
+  ],
+  "port": "REDACTED",
+  "sanitization": "Local paths, port identity and unrelated metadata removed. Diagnostic request/response bytes and acquisition timing retained."
+}

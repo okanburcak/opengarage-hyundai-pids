@@ -1,0 +1,3139 @@
+{
+  "started_at": "2026-12-28T21:22:37.329842+03:00",
+  "ended_at": "2026-12-28T21:22:49.803007+03:00",
+  "label": "validation-independent-trim-validation",
+  "error": null,
+  "capture_type": "bracketed PID validation",
+  "condition": "independent-trim-validation",
+  "ownership_check": "fuser before/after open plus TIOCEXCL; privileged clients may bypass exclusivity",
+  "manufacturer_values_decoded": false,
+  "exchanges": [
+    {
+      "timestamp": "2026-12-28T21:22:37.330144+03:00",
+      "elapsed_seconds": 0.001,
+      "command": "ATZ",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATZ\r\r\rELM327 v2.3\r\r>",
+      "raw_bytes_hex": "41545a0d0d0d454c4d3332372076322e330d0d3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:38.752568+03:00",
+      "elapsed_seconds": 1.423,
+      "command": "ATE1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATE1\rOK\r\r>",
+      "raw_bytes_hex": "415445310d4f4b0d0d3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:38.772455+03:00",
+      "elapsed_seconds": 1.443,
+      "command": "ATL1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATL1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544c310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:38.783092+03:00",
+      "elapsed_seconds": 1.454,
+      "command": "ATH1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATH1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415448310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:38.794217+03:00",
+      "elapsed_seconds": 1.465,
+      "command": "ATSP0",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSP0\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41545350300d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:38.806117+03:00",
+      "elapsed_seconds": 1.477,
+      "command": "0100",
+      "target_ecu": null,
+      "cycle": null,
+      "role": "protocol discovery",
+      "raw_text": "0100\rSEARCHING...\r\n7E9 06 41 00 88 18 80 13 \r\n7E8 06 41 00 BE 3E B8 13 \r\n\r\n>",
+      "raw_bytes_hex": "303130300d534541524348494e472e2e2e0d0a374539203036203431203030203838203138203830203133200d0a374538203036203431203030204245203345204238203133200d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:38.962890+03:00",
+      "elapsed_seconds": 1.633,
+      "command": "ATDPN",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATDPN\rA6\r\n\r\n>",
+      "raw_bytes_hex": "415444504e0d41360d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:38.986744+03:00",
+      "elapsed_seconds": 1.657,
+      "command": "ATCAF1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCAF1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "4154434146310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:38.999140+03:00",
+      "elapsed_seconds": 1.67,
+      "command": "ATCFC1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCFC1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "4154434643310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:39.011814+03:00",
+      "elapsed_seconds": 1.682,
+      "command": "ATSH7E0",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7E0\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483745300d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:39.029280+03:00",
+      "elapsed_seconds": 1.7,
+      "command": "ATCRA7E8",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCRA7E8\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544352413745380d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:39.042225+03:00",
+      "elapsed_seconds": 1.713,
+      "command": "0100",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "0100\r7E8 06 41 00 BE 3E B8 13 \r\n\r\n>",
+      "raw_bytes_hex": "303130300d374538203036203431203030204245203345204238203133200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 00 BE 3E B8 13"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 6,
+        "payload_hex": "41 00 BE 3E B8 13",
+        "support_bitmap_hex": "BE3EB813"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:39.179114+03:00",
+      "elapsed_seconds": 1.85,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 100,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 78 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203738200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 78"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 78",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -6.25,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:39.312447+03:00",
+      "elapsed_seconds": 1.983,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 100,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 F8 78 00 00 09 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204638203738203030203030203039203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF F8 78 00 00 09 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF F8 78 00 00 09 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:39.477091+03:00",
+      "elapsed_seconds": 2.148,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 100,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 79 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203739200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 79"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 79",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -5.46875,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:39.611068+03:00",
+      "elapsed_seconds": 2.282,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 103,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:39.740470+03:00",
+      "elapsed_seconds": 2.411,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 103,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 CA 79 00 00 0A 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204341203739203030203030203041203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF CA 79 00 00 0A 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF CA 79 00 00 0A 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:39.861167+03:00",
+      "elapsed_seconds": 2.532,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 103,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:39.958567+03:00",
+      "elapsed_seconds": 2.629,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 200,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 7A \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203741200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7A"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7A",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -4.6875,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:40.043350+03:00",
+      "elapsed_seconds": 2.714,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 200,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 65 7A 00 00 09 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 62 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203635203741203030203030203039203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203632203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 65 7A 00 00 09 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 62 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 65 7A 00 00 09 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 62 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:40.163886+03:00",
+      "elapsed_seconds": 2.834,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 200,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 7A \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203741200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7A"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7A",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -4.6875,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:40.263567+03:00",
+      "elapsed_seconds": 2.934,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 203,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:40.353608+03:00",
+      "elapsed_seconds": 3.024,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 203,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 CE 7B 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 66 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204345203742203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203636203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF CE 7B 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 66 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF CE 7B 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 66 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:40.454334+03:00",
+      "elapsed_seconds": 3.125,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 203,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:40.529722+03:00",
+      "elapsed_seconds": 3.2,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 300,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 7D \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203744200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7D"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7D",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -2.34375,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:40.606013+03:00",
+      "elapsed_seconds": 3.277,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 300,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 06 7E 00 00 05 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 67 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203036203745203030203030203035203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203637203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 06 7E 00 00 05 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 67 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 06 7E 00 00 05 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 67 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:40.711219+03:00",
+      "elapsed_seconds": 3.382,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 300,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 7E \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203745200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7E"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7E",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -1.5625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:40.789658+03:00",
+      "elapsed_seconds": 3.46,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 303,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:40.872237+03:00",
+      "elapsed_seconds": 3.543,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 303,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 AD 80 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 68 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204144203830203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203638203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF AD 80 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF AD 80 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:40.977759+03:00",
+      "elapsed_seconds": 3.648,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 303,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:41.059266+03:00",
+      "elapsed_seconds": 3.73,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 400,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 81 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203831200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 81"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 81",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 0.78125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:41.142290+03:00",
+      "elapsed_seconds": 3.813,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 400,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 66 7D 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 69 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203636203744203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203639203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 66 7D 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 69 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 66 7D 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 69 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:41.246316+03:00",
+      "elapsed_seconds": 3.917,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 400,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 7C \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203743200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7C"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7C",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -3.125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:41.321650+03:00",
+      "elapsed_seconds": 3.992,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 403,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:41.398370+03:00",
+      "elapsed_seconds": 4.069,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 403,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 C7 80 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 69 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204337203830203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203639203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF C7 80 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 69 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF C7 80 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 69 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:41.498410+03:00",
+      "elapsed_seconds": 4.169,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 403,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:41.572883+03:00",
+      "elapsed_seconds": 4.243,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 500,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 82 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203832200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 82"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 82",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 1.5625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:41.650551+03:00",
+      "elapsed_seconds": 4.321,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 500,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 A0 83 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 69 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204130203833203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203639203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF A0 83 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 69 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF A0 83 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 69 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:41.761932+03:00",
+      "elapsed_seconds": 4.433,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 500,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 84 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203834200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 84"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 84",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 3.125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:41.847373+03:00",
+      "elapsed_seconds": 4.518,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 503,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:41.918778+03:00",
+      "elapsed_seconds": 4.589,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 503,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 8D 85 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 6A 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203844203835203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203641203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 8D 85 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6A 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 8D 85 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6A 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.016666+03:00",
+      "elapsed_seconds": 4.687,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 503,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.089664+03:00",
+      "elapsed_seconds": 4.76,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 600,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 81 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203831200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 81"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 81",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 0.78125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.168756+03:00",
+      "elapsed_seconds": 4.839,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 600,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 D5 7F 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 6A 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204435203746203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203641203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF D5 7F 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6A 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF D5 7F 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6A 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.267689+03:00",
+      "elapsed_seconds": 4.938,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 600,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 7F \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203746200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7F"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7F",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -0.78125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.342524+03:00",
+      "elapsed_seconds": 5.013,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 603,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.419365+03:00",
+      "elapsed_seconds": 5.09,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 603,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 22 84 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 6A 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203232203834203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203641203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 22 84 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6A 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 22 84 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6A 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.532652+03:00",
+      "elapsed_seconds": 5.203,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 603,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.613103+03:00",
+      "elapsed_seconds": 5.284,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 700,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 81 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203831200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 81"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 81",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 0.78125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.687015+03:00",
+      "elapsed_seconds": 5.358,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 700,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 06 7F 00 00 03 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 6B 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203036203746203030203030203033203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203642203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 06 7F 00 00 03 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6B 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 06 7F 00 00 03 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6B 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.785736+03:00",
+      "elapsed_seconds": 5.456,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 700,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 7E \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203745200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7E"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7E",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -1.5625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.861983+03:00",
+      "elapsed_seconds": 5.533,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 703,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:42.938842+03:00",
+      "elapsed_seconds": 5.609,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 703,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 22 84 00 00 03 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 6B 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203232203834203030203030203033203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203642203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 22 84 00 00 03 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6B 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 22 84 00 00 03 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6B 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.039930+03:00",
+      "elapsed_seconds": 5.711,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 703,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.120122+03:00",
+      "elapsed_seconds": 5.791,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 800,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 81 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203831200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 81"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 81",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 0.78125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.199090+03:00",
+      "elapsed_seconds": 5.87,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 800,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 02 81 00 00 03 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 6B 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203032203831203030203030203033203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203642203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 02 81 00 00 03 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6B 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 02 81 00 00 03 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6B 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.300504+03:00",
+      "elapsed_seconds": 5.971,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 800,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 80",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.381504+03:00",
+      "elapsed_seconds": 6.052,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 803,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.459059+03:00",
+      "elapsed_seconds": 6.13,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 803,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 91 81 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 6A 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203931203831203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203641203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 91 81 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6A 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 91 81 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 6A 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.559502+03:00",
+      "elapsed_seconds": 6.23,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 803,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.638544+03:00",
+      "elapsed_seconds": 6.309,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 900,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 83 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203833200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 83"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 83",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 2.34375,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.719154+03:00",
+      "elapsed_seconds": 6.39,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 900,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 39 84 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 68 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203339203834203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203638203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 39 84 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 39 84 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.819427+03:00",
+      "elapsed_seconds": 6.49,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 900,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 84 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203834200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 84"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 84",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 3.125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.889847+03:00",
+      "elapsed_seconds": 6.56,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 903,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:43.964553+03:00",
+      "elapsed_seconds": 6.635,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 903,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 A1 86 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 68 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204131203836203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203638203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF A1 86 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF A1 86 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.074302+03:00",
+      "elapsed_seconds": 6.745,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 903,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.152992+03:00",
+      "elapsed_seconds": 6.824,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1000,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 84 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203834200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 84"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 84",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 3.125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.227591+03:00",
+      "elapsed_seconds": 6.898,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1000,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 76 83 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 68 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203736203833203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203638203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 76 83 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 76 83 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.327906+03:00",
+      "elapsed_seconds": 6.999,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1000,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 82 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203832200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 82"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 82",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 1.5625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.406169+03:00",
+      "elapsed_seconds": 7.077,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1003,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.477304+03:00",
+      "elapsed_seconds": 7.148,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1003,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 EC 80 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 68 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204543203830203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203638203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF EC 80 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF EC 80 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.589309+03:00",
+      "elapsed_seconds": 7.26,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1003,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.659675+03:00",
+      "elapsed_seconds": 7.33,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1100,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 7F \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203746200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7F"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7F",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -0.78125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.730362+03:00",
+      "elapsed_seconds": 7.401,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1100,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 89 7E 00 00 04 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 68 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203839203745203030203030203034203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203638203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 89 7E 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 89 7E 00 00 04 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 68 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.839194+03:00",
+      "elapsed_seconds": 7.51,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1100,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 7D \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203744200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7D"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7D",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -2.34375,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.909146+03:00",
+      "elapsed_seconds": 7.58,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1103,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:44.988385+03:00",
+      "elapsed_seconds": 7.659,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1103,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 5A 7C 00 00 05 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 67 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203541203743203030203030203035203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203637203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 5A 7C 00 00 05 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 67 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 5A 7C 00 00 05 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 67 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:45.088055+03:00",
+      "elapsed_seconds": 7.759,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1103,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:45.159073+03:00",
+      "elapsed_seconds": 7.83,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1200,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 7B \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203742200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7B"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7B",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -3.90625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:45.234548+03:00",
+      "elapsed_seconds": 7.905,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1200,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 4E 7E 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 64 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203445203745203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203634203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 4E 7E 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 64 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 4E 7E 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 64 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:45.342619+03:00",
+      "elapsed_seconds": 8.013,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1200,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 7E \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203745200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7E"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7E",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -1.5625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:45.434582+03:00",
+      "elapsed_seconds": 8.105,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1203,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:45.508001+03:00",
+      "elapsed_seconds": 8.179,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1203,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 D7 7F 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204437203746203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF D7 7F 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF D7 7F 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:45.607545+03:00",
+      "elapsed_seconds": 8.278,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1203,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:45.679643+03:00",
+      "elapsed_seconds": 8.35,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1300,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 80",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:45.754770+03:00",
+      "elapsed_seconds": 8.425,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1300,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 34 81 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203334203831203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 34 81 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 34 81 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:45.859132+03:00",
+      "elapsed_seconds": 8.53,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1300,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 81 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203831200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 81"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 81",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 0.78125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:45.938216+03:00",
+      "elapsed_seconds": 8.609,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1303,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.010607+03:00",
+      "elapsed_seconds": 8.681,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1303,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 86 82 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203836203832203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 86 82 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 86 82 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.117867+03:00",
+      "elapsed_seconds": 8.788,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1303,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.184580+03:00",
+      "elapsed_seconds": 8.855,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1400,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 83 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203833200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 83"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 83",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 2.34375,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.260488+03:00",
+      "elapsed_seconds": 8.931,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1400,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 BA 83 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204241203833203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF BA 83 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF BA 83 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.370009+03:00",
+      "elapsed_seconds": 9.041,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1400,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 83 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203833200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 83"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 83",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 2.34375,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.450170+03:00",
+      "elapsed_seconds": 9.121,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1403,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.520368+03:00",
+      "elapsed_seconds": 9.191,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1403,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 B2 81 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204232203831203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF B2 81 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF B2 81 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.633289+03:00",
+      "elapsed_seconds": 9.304,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1403,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.708429+03:00",
+      "elapsed_seconds": 9.379,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1500,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 81 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203831200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 81"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 81",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 0.78125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.779887+03:00",
+      "elapsed_seconds": 9.45,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1500,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 7A 80 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203741203830203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 7A 80 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 7A 80 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.880806+03:00",
+      "elapsed_seconds": 9.551,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1500,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 80",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:46.952439+03:00",
+      "elapsed_seconds": 9.623,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1503,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.030378+03:00",
+      "elapsed_seconds": 9.701,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1503,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 4E 7F 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203445203746203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 4E 7F 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 4E 7F 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.142504+03:00",
+      "elapsed_seconds": 9.813,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1503,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.218339+03:00",
+      "elapsed_seconds": 9.889,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1600,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 7E \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203745200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7E"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7E",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -1.5625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.289322+03:00",
+      "elapsed_seconds": 9.96,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1600,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 35 7E 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203335203745203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 35 7E 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 35 7E 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.389593+03:00",
+      "elapsed_seconds": 10.06,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1600,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 7E \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203745200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7E"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7E",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -1.5625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.455450+03:00",
+      "elapsed_seconds": 10.126,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1603,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.529298+03:00",
+      "elapsed_seconds": 10.2,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1603,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 2D 7D 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203244203744203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 2D 7D 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 2D 7D 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.629310+03:00",
+      "elapsed_seconds": 10.3,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1603,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.699538+03:00",
+      "elapsed_seconds": 10.37,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1700,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 7C \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203743200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7C"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7C",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -3.125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.783591+03:00",
+      "elapsed_seconds": 10.454,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1700,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 0F 7C 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203046203743203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 0F 7C 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 0F 7C 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.888515+03:00",
+      "elapsed_seconds": 10.559,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1700,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 7B \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203742200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7B"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7B",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -3.90625,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:47.958936+03:00",
+      "elapsed_seconds": 10.63,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1703,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.030562+03:00",
+      "elapsed_seconds": 10.701,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1703,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 FC 7A 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204643203741203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF FC 7A 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF FC 7A 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.142321+03:00",
+      "elapsed_seconds": 10.813,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1703,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.218548+03:00",
+      "elapsed_seconds": 10.889,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1800,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 7A \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203741200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 7A"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 7A",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -4.6875,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.288987+03:00",
+      "elapsed_seconds": 10.96,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1800,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 E9 79 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204539203739203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF E9 79 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF E9 79 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.387957+03:00",
+      "elapsed_seconds": 11.059,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1800,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 79 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203739200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 79"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 79",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -5.46875,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.459243+03:00",
+      "elapsed_seconds": 11.13,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1803,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.530828+03:00",
+      "elapsed_seconds": 11.201,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1803,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 D6 78 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204436203738203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF D6 78 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF D6 78 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.642698+03:00",
+      "elapsed_seconds": 11.313,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1803,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.718031+03:00",
+      "elapsed_seconds": 11.389,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1900,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 78 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203738200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 78"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 78",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -6.25,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.793229+03:00",
+      "elapsed_seconds": 11.464,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1900,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 B8 77 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204238203737203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF B8 77 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF B8 77 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.903875+03:00",
+      "elapsed_seconds": 11.574,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1900,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 77 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203737200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 77"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 77",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -7.03125,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:48.979415+03:00",
+      "elapsed_seconds": 11.65,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1903,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:49.055155+03:00",
+      "elapsed_seconds": 11.726,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1903,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 A4 76 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204134203736203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF A4 76 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF A4 76 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:49.157519+03:00",
+      "elapsed_seconds": 11.828,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1903,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:49.231032+03:00",
+      "elapsed_seconds": 11.902,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 2000,
+      "role": "reference_before",
+      "raw_text": "0106\r7E8 03 41 06 75 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203735200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 75"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 75",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -8.59375,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:49.310074+03:00",
+      "elapsed_seconds": 11.981,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 2000,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 90 75 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203930203735203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 90 75 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 90 75 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:49.428205+03:00",
+      "elapsed_seconds": 12.099,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 2000,
+      "role": "reference_after",
+      "raw_text": "0106\r7E8 03 41 06 75 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203735200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 75"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 75",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": -8.59375,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:49.503713+03:00",
+      "elapsed_seconds": 12.174,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 2003,
+      "role": "reference_before",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:49.580400+03:00",
+      "elapsed_seconds": 12.251,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 2003,
+      "role": "candidate_engine_block",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 22 78 00 00 06 00 00 \r\n7E8 22 00 47 80 00 00 BB 02 \r\n7E8 23 00 00 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 03 03 63 7F 00 \r\n7E8 26 14 00 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231203232203738203030203030203036203030203030200d0a374538203232203030203437203830203030203030204242203032200d0a374538203233203030203030203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203033203033203633203746203030200d0a374538203236203134203030203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF 22 78 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF 22 78 00 00 06 00 00 00 47 80 00 00 BB 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 03 63 7F 00 14 00 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:49.691634+03:00",
+      "elapsed_seconds": 12.362,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 2003,
+      "role": "reference_after",
+      "raw_text": "0107\r7E8 03 41 07 80 \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 80",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": 0.0,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T21:22:49.774550+03:00",
+      "elapsed_seconds": 12.445,
+      "command": "ATAR",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATAR\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415441520d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T21:22:49.787645+03:00",
+      "elapsed_seconds": 12.458,
+      "command": "ATSH7DF",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7DF\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483744460d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    }
+  ],
+  "port": "REDACTED",
+  "sanitization": "Local paths, port identity and unrelated metadata removed. Diagnostic request/response bytes and acquisition timing retained."
+}

@@ -1,0 +1,1275 @@
+{
+  "started_at": "2026-12-28T20:54:34.912808+03:00",
+  "ended_at": "2026-12-28T20:54:45.578827+03:00",
+  "label": "2009-petrol",
+  "error": null,
+  "protocol": "A6",
+  "manufacturer_values_decoded": false,
+  "exchanges": [
+    {
+      "timestamp": "2026-12-28T20:54:34.913232+03:00",
+      "elapsed_seconds": 0.001,
+      "command": "ATZ",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATZ\r\r\rELM327 v2.3\r\r>",
+      "raw_bytes_hex": "41545a0d0d0d454c4d3332372076322e330d0d3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:36.796467+03:00",
+      "elapsed_seconds": 1.884,
+      "command": "ATE1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATE1\rOK\r\r>",
+      "raw_bytes_hex": "415445310d4f4b0d0d3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:36.816122+03:00",
+      "elapsed_seconds": 1.904,
+      "command": "ATL1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATL1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544c310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:36.829451+03:00",
+      "elapsed_seconds": 1.917,
+      "command": "ATH1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATH1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415448310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:36.844064+03:00",
+      "elapsed_seconds": 1.932,
+      "command": "ATSP0",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSP0\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41545350300d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:36.888400+03:00",
+      "elapsed_seconds": 1.976,
+      "command": "0100",
+      "target_ecu": null,
+      "cycle": null,
+      "role": "protocol discovery",
+      "raw_text": "0100\rSEARCHING...\r\n7E9 06 41 00 88 18 80 13 \r\n7E8 06 41 00 BE 3E B8 13 \r\n\r\n>",
+      "raw_bytes_hex": "303130300d534541524348494e472e2e2e0d0a374539203036203431203030203838203138203830203133200d0a374538203036203431203030204245203345204238203133200d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:37.085322+03:00",
+      "elapsed_seconds": 2.173,
+      "command": "ATDPN",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATDPN\rA6\r\n\r\n>",
+      "raw_bytes_hex": "415444504e0d41360d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:37.106366+03:00",
+      "elapsed_seconds": 2.194,
+      "command": "ATCAF1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCAF1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "4154434146310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:37.119519+03:00",
+      "elapsed_seconds": 2.207,
+      "command": "ATCFC1",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCFC1\rOK\r\n\r\n>",
+      "raw_bytes_hex": "4154434643310d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:37.133182+03:00",
+      "elapsed_seconds": 2.221,
+      "command": "ATSH7E0",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7E0\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483745300d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:37.148211+03:00",
+      "elapsed_seconds": 2.236,
+      "command": "ATCRA7E8",
+      "target_ecu": null,
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATCRA7E8\rOK\r\n\r\n>",
+      "raw_bytes_hex": "41544352413745380d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:37.198541+03:00",
+      "elapsed_seconds": 2.286,
+      "command": "0101",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0101\r7E8 06 41 01 00 07 61 01 \r\n\r\n>",
+      "raw_bytes_hex": "303130310d374538203036203431203031203030203037203631203031200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 01 00 07 61 01"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 6,
+        "payload_hex": "41 01 00 07 61 01",
+        "standard": {
+          "name": "Monitor status",
+          "raw_data_hex": "00 07 61 01",
+          "mil_on": false,
+          "dtc_count": 0
+        }
+      },
+      "repository_signal_ids": [
+        "ACRF_RDY",
+        "ACRF_SUP",
+        "AIR_RDY",
+        "AIR_SUP",
+        "CAT_RDY",
+        "CAT_SUP",
+        "CCM_RDY",
+        "CCM_SUP",
+        "CIM_SUP",
+        "DTC_CNT",
+        "EGR_RDY",
+        "EGR_SUP",
+        "EVAP_RDY",
+        "EVAP_SUP",
+        "FUEL_RDY",
+        "FUEL_SUP",
+        "HCAT_RDY",
+        "HCAT_SUP",
+        "HTR_RDY",
+        "HTR_SUP",
+        "MIL",
+        "MIS_RDY",
+        "MIS_SUP",
+        "O2S_RDY",
+        "O2S_SUP"
+      ],
+      "repository_command_ids": [
+        "0101"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:37.442172+03:00",
+      "elapsed_seconds": 2.53,
+      "command": "0103",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0103\r7E8 04 41 03 02 00 \r\n\r\n>",
+      "raw_bytes_hex": "303130330d374538203034203431203033203032203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 03 02 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 03 02 00",
+        "standard": {
+          "name": "Fuel system status bytes",
+          "raw_data_hex": "02 00"
+        }
+      },
+      "repository_signal_ids": [
+        "FUELSYS1",
+        "FUELSYS2"
+      ],
+      "repository_command_ids": [
+        "0103"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:37.706773+03:00",
+      "elapsed_seconds": 2.794,
+      "command": "0104",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0104\r7E8 03 41 04 40 \r\n\r\n>",
+      "raw_bytes_hex": "303130340d374538203033203431203034203430200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 04 40"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 04 40",
+        "standard": {
+          "name": "Engine load",
+          "value": 25.09804,
+          "unit": "%"
+        }
+      },
+      "repository_signal_ids": [
+        "LOAD_PCT"
+      ],
+      "repository_command_ids": [
+        "0104",
+        "7E0.0104"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:37.953794+03:00",
+      "elapsed_seconds": 3.041,
+      "command": "0105",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0105\r7E8 03 41 05 82 \r\n\r\n>",
+      "raw_bytes_hex": "303130350d374538203033203431203035203832200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 05 82"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 05 82",
+        "standard": {
+          "name": "Coolant temperature",
+          "value": 90,
+          "unit": "degC"
+        }
+      },
+      "repository_signal_ids": [
+        "ECT"
+      ],
+      "repository_command_ids": [
+        "0105",
+        "7E0.0105"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:38.252807+03:00",
+      "elapsed_seconds": 3.34,
+      "command": "0106",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0106\r7E8 03 41 06 83 \r\n\r\n>",
+      "raw_bytes_hex": "303130360d374538203033203431203036203833200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 06 83"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 06 83",
+        "standard": {
+          "name": "Short-term fuel trim bank 1",
+          "value": 2.34375,
+          "unit": "%"
+        }
+      },
+      "repository_signal_ids": [
+        "SHRTFT1"
+      ],
+      "repository_command_ids": [
+        "0106",
+        "7E0.0106"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:38.485416+03:00",
+      "elapsed_seconds": 3.573,
+      "command": "0107",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0107\r7E8 03 41 07 7F \r\n\r\n>",
+      "raw_bytes_hex": "303130370d374538203033203431203037203746200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 07 7F"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 07 7F",
+        "standard": {
+          "name": "Long-term fuel trim bank 1",
+          "value": -0.78125,
+          "unit": "%"
+        }
+      },
+      "repository_signal_ids": [
+        "LONGFT1"
+      ],
+      "repository_command_ids": [
+        "0107"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:38.752799+03:00",
+      "elapsed_seconds": 3.84,
+      "command": "010B",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "010B\r7E8 03 41 0B 24 \r\n\r\n>",
+      "raw_bytes_hex": "303130420d374538203033203431203042203234200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0B 24"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0B 24",
+        "standard": {
+          "name": "Manifold absolute pressure",
+          "value": 36,
+          "unit": "kPa"
+        }
+      },
+      "repository_signal_ids": [
+        "MAP"
+      ],
+      "repository_command_ids": [
+        "010B"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:38.987755+03:00",
+      "elapsed_seconds": 4.075,
+      "command": "010C",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "010C\r7E8 04 41 0C 0A B6 \r\n\r\n>",
+      "raw_bytes_hex": "303130430d374538203034203431203043203041204236200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0C 0A B6"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 0C 0A B6",
+        "standard": {
+          "name": "Engine speed",
+          "value": 685.5,
+          "unit": "rpm"
+        }
+      },
+      "repository_signal_ids": [
+        "RPM"
+      ],
+      "repository_command_ids": [
+        "010C"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:39.228901+03:00",
+      "elapsed_seconds": 4.316,
+      "command": "010D",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "010D\r7E8 03 41 0D 00 \r\n\r\n>",
+      "raw_bytes_hex": "303130440d374538203033203431203044203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0D 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0D 00",
+        "standard": {
+          "name": "Vehicle speed",
+          "value": 0,
+          "unit": "km/h"
+        }
+      },
+      "repository_signal_ids": [
+        "VSS"
+      ],
+      "repository_command_ids": [
+        "010D"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:39.472825+03:00",
+      "elapsed_seconds": 4.56,
+      "command": "010E",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "010E\r7E8 03 41 0E 86 \r\n\r\n>",
+      "raw_bytes_hex": "303130450d374538203033203431203045203836200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0E 86"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0E 86",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "SPARKADV"
+      ],
+      "repository_command_ids": [
+        "010E"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:39.707814+03:00",
+      "elapsed_seconds": 4.795,
+      "command": "010F",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "010F\r7E8 03 41 0F 53 \r\n\r\n>",
+      "raw_bytes_hex": "303130460d374538203033203431203046203533200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 0F 53"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 0F 53",
+        "standard": {
+          "name": "Intake air temperature",
+          "value": 43,
+          "unit": "degC"
+        }
+      },
+      "repository_signal_ids": [
+        "IAT"
+      ],
+      "repository_command_ids": [
+        "010F"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:39.952858+03:00",
+      "elapsed_seconds": 5.04,
+      "command": "0111",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0111\r7E8 03 41 11 13 \r\n\r\n>",
+      "raw_bytes_hex": "303131310d374538203033203431203131203133200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 11 13"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 11 13",
+        "standard": {
+          "name": "Throttle position",
+          "value": 7.45098,
+          "unit": "%"
+        }
+      },
+      "repository_signal_ids": [
+        "TP"
+      ],
+      "repository_command_ids": [
+        "0111",
+        "7E0.0111"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:40.253032+03:00",
+      "elapsed_seconds": 5.341,
+      "command": "0113",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0113\r7E8 03 41 13 03 \r\n\r\n>",
+      "raw_bytes_hex": "303131330d374538203033203431203133203033200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 13 03"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 13 03",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "O2S11_EXISTS",
+        "O2S12_EXISTS",
+        "O2S13_EXISTS",
+        "O2S14_EXISTS",
+        "O2S21_EXISTS",
+        "O2S22_EXISTS",
+        "O2S23_EXISTS",
+        "O2S24_EXISTS"
+      ],
+      "repository_command_ids": [
+        "0113"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:40.489262+03:00",
+      "elapsed_seconds": 5.577,
+      "command": "0114",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0114\r7E8 04 41 14 14 80 \r\n\r\n>",
+      "raw_bytes_hex": "303131340d374538203034203431203134203134203830200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 14 14 80"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 14 14 80",
+        "standard": {
+          "name": "Upstream O2 voltage",
+          "value": 0.1,
+          "unit": "V",
+          "trim_byte_hex": "80"
+        }
+      },
+      "repository_signal_ids": [
+        "O2S11",
+        "SHRTFT11"
+      ],
+      "repository_command_ids": [
+        "0114"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:40.731584+03:00",
+      "elapsed_seconds": 5.819,
+      "command": "0115",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0115\r7E8 04 41 15 51 FF \r\n\r\n>",
+      "raw_bytes_hex": "303131350d374538203034203431203135203531204646200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 15 51 FF"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 15 51 FF",
+        "standard": {
+          "name": "Downstream O2 voltage",
+          "value": 0.405,
+          "unit": "V",
+          "trim_byte_hex": "FF"
+        }
+      },
+      "repository_signal_ids": [
+        "O2S12",
+        "SHRTFT12"
+      ],
+      "repository_command_ids": [
+        "0115"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:40.973801+03:00",
+      "elapsed_seconds": 6.061,
+      "command": "011C",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "011C\r7E8 03 41 1C 06 \r\n\r\n>",
+      "raw_bytes_hex": "303131430d374538203033203431203143203036200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 1C 06"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 1C 06",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "OBDSUP"
+      ],
+      "repository_command_ids": [
+        "011C"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:41.190980+03:00",
+      "elapsed_seconds": 6.278,
+      "command": "011F",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "011F\r7E8 04 41 1F 03 BE \r\n\r\n>",
+      "raw_bytes_hex": "303131460d374538203034203431203146203033204245200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 1F 03 BE"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 1F 03 BE",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "RUNTM"
+      ],
+      "repository_command_ids": [
+        "011F"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:41.394427+03:00",
+      "elapsed_seconds": 6.482,
+      "command": "0121",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0121\r7E8 04 41 21 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "303132310d374538203034203431203231203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 21 00 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 21 00 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "MIL_DIST"
+      ],
+      "repository_command_ids": [
+        "0121"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:41.595811+03:00",
+      "elapsed_seconds": 6.683,
+      "command": "012E",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "012E\r7E8 03 41 2E 00 \r\n\r\n>",
+      "raw_bytes_hex": "303132450d374538203033203431203245203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 2E 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 2E 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "EVAP_PCT"
+      ],
+      "repository_command_ids": [
+        "012E"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:41.795761+03:00",
+      "elapsed_seconds": 6.883,
+      "command": "0130",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0130\r7E8 03 41 30 03 \r\n\r\n>",
+      "raw_bytes_hex": "303133300d374538203033203431203330203033200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 30 03"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 30 03",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "WARM_UPS"
+      ],
+      "repository_command_ids": [
+        "0130"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:42.001455+03:00",
+      "elapsed_seconds": 7.089,
+      "command": "0131",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0131\r7E8 04 41 31 00 16 \r\n\r\n>",
+      "raw_bytes_hex": "303133310d374538203034203431203331203030203136200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 31 00 16"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 31 00 16",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "CLR_DIST"
+      ],
+      "repository_command_ids": [
+        "0131",
+        "7E0.0131"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:42.207822+03:00",
+      "elapsed_seconds": 7.295,
+      "command": "0133",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0133\rNO DATA\r\n\r\n>",
+      "raw_bytes_hex": "303133330d4e4f20444154410d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [],
+        "framing_issues": [],
+        "status": "no_matching_ecu_payload"
+      },
+      "repository_signal_ids": [
+        "BARO"
+      ],
+      "repository_command_ids": [
+        "0133"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:42.444037+03:00",
+      "elapsed_seconds": 7.532,
+      "command": "013C",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "013C\r7E8 04 41 3C 16 57 \r\n\r\n>",
+      "raw_bytes_hex": "303133430d374538203034203431203343203136203537200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 3C 16 57"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 3C 16 57",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "CATEMP11"
+      ],
+      "repository_command_ids": [
+        "013C"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:42.654476+03:00",
+      "elapsed_seconds": 7.742,
+      "command": "013E",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "013E\rNO DATA\r\n\r\n>",
+      "raw_bytes_hex": "303133450d4e4f20444154410d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [],
+        "framing_issues": [],
+        "status": "no_matching_ecu_payload"
+      },
+      "repository_signal_ids": [
+        "CATEMP12"
+      ],
+      "repository_command_ids": [
+        "013E"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:42.890121+03:00",
+      "elapsed_seconds": 7.978,
+      "command": "0141",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0141\r7E8 06 41 41 00 07 61 21 \r\n\r\n>",
+      "raw_bytes_hex": "303134310d374538203036203431203431203030203037203631203231200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 41 00 07 61 21"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 6,
+        "payload_hex": "41 41 00 07 61 21",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "ACRFCMPL",
+        "ACRF_ENA",
+        "AIR_CMPL",
+        "AIR_ENA",
+        "CAT_CMPL",
+        "CAT_ENA",
+        "CCM_CMPL",
+        "CCM_ENA",
+        "CIM_SUP_FLAG",
+        "EGR_CMPL",
+        "EGR_ENA",
+        "EVAPCMPL",
+        "EVAP_ENA",
+        "FUEL_CMPL",
+        "FUEL_ENA",
+        "HCATCMPL",
+        "HCAT_ENA",
+        "HTR_CMPL",
+        "HTR_ENA",
+        "MIS_CMPL",
+        "MIS_ENA",
+        "O2S_CMPL",
+        "O2S_ENA"
+      ],
+      "repository_command_ids": [
+        "0141"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:43.134323+03:00",
+      "elapsed_seconds": 8.222,
+      "command": "0142",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0142\rNO DATA\r\n\r\n>",
+      "raw_bytes_hex": "303134320d4e4f20444154410d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [],
+        "framing_issues": [],
+        "status": "no_matching_ecu_payload"
+      },
+      "repository_signal_ids": [
+        "VPWR"
+      ],
+      "repository_command_ids": [
+        "0142"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:43.364100+03:00",
+      "elapsed_seconds": 8.452,
+      "command": "0143",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0143\r7E8 04 41 43 00 35 \r\n\r\n>",
+      "raw_bytes_hex": "303134330d374538203034203431203433203030203335200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 43 00 35"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 43 00 35",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "LOAD_ABS"
+      ],
+      "repository_command_ids": [
+        "0143"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:43.561766+03:00",
+      "elapsed_seconds": 8.649,
+      "command": "0144",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0144\r7E8 04 41 44 80 00 \r\n\r\n>",
+      "raw_bytes_hex": "303134340d374538203034203431203434203830203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 44 80 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 4,
+        "payload_hex": "41 44 80 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "EQ_RAT"
+      ],
+      "repository_command_ids": [
+        "0144",
+        "7E0.0144"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:43.765715+03:00",
+      "elapsed_seconds": 8.853,
+      "command": "0145",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0145\r7E8 03 41 45 00 \r\n\r\n>",
+      "raw_bytes_hex": "303134350d374538203033203431203435203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 45 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 45 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "TP_R"
+      ],
+      "repository_command_ids": [
+        "0145"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:43.972927+03:00",
+      "elapsed_seconds": 9.06,
+      "command": "0146",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "0146\r7E8 03 41 46 40 \r\n\r\n>",
+      "raw_bytes_hex": "303134360d374538203033203431203436203430200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "41 46 40"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 3,
+        "payload_hex": "41 46 40",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "AAT"
+      ],
+      "repository_command_ids": [
+        "0146"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:44.172809+03:00",
+      "elapsed_seconds": 9.26,
+      "command": "014D",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "014D\rNO DATA\r\n\r\n>",
+      "raw_bytes_hex": "303134440d4e4f20444154410d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [],
+        "framing_issues": [],
+        "status": "no_matching_ecu_payload"
+      },
+      "repository_signal_ids": [
+        "MIL_TIME"
+      ],
+      "repository_command_ids": [
+        "014D"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:44.401538+03:00",
+      "elapsed_seconds": 9.489,
+      "command": "014E",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "014E\rNO DATA\r\n\r\n>",
+      "raw_bytes_hex": "303134450d4e4f20444154410d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [],
+        "framing_issues": [],
+        "status": "no_matching_ecu_payload"
+      },
+      "repository_signal_ids": [
+        "CLR_TIME"
+      ],
+      "repository_command_ids": [
+        "014E"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:44.637342+03:00",
+      "elapsed_seconds": 9.725,
+      "command": "2101",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "2101\r7E8 10 0F 61 01 FF 80 00 00 \r\n7E8 21 23 00 01 40 71 91 F0 \r\n7E8 22 17 04 00 00 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130310d374538203130203046203631203031204646203830203030203030200d0a374538203231203233203030203031203430203731203931204630200d0a374538203232203137203034203030203030203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 01 FF 80 00 00 23 00 01 40 71 91 F0 17 04"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 15,
+        "payload_hex": "61 01 FF 80 00 00 23 00 01 40 71 91 F0 17 04",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "I30_COMMANDED_ENGINE_IDLE_RPM_FD",
+        "I30_CONTROL_MODULE_VOLTAGE_AFTER_IGNITION_FD",
+        "I30_CONTROL_MODULE_VOLTAGE_FD",
+        "I30_COOLANT_T_SENSOR_VOLTAGE_FD",
+        "I30_ENGINE_COOLANT_T_FD",
+        "I30_ENGINE_OIL_T_FD",
+        "I30_ENGINE_RPM_FD",
+        "I30_IAT_SENSOR_VOLTAGE_FD",
+        "I30_INTAKE_AIR_T_FD",
+        "I30_INTAKE_MANIFOLD_ABSOLUTE_PRESSURE_FD",
+        "I30_MAP_SENSOR_VOLTAGE_FD"
+      ],
+      "repository_command_ids": [
+        "7E0.7E8.2101|f=-2011"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:44.858815+03:00",
+      "elapsed_seconds": 9.946,
+      "command": "2102",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "2102\r7E8 10 3C 61 02 0F FF E7 F0 \r\n7E8 21 00 00 00 00 00 00 00 \r\n7E8 22 00 2E 01 F7 24 2C 03 \r\n7E8 23 00 64 00 05 40 13 00 \r\n7E8 24 56 13 11 3F 93 00 B9 \r\n7E8 25 7C 7A 00 00 00 00 C6 \r\n7E8 26 FD 00 00 1D 03 1D 03 \r\n7E8 27 1F 03 1F 03 00 00 00 \r\n7E8 28 00 00 00 00 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130320d374538203130203343203631203032203046204646204537204630200d0a374538203231203030203030203030203030203030203030203030200d0a374538203232203030203245203031204637203234203243203033200d0a374538203233203030203634203030203035203430203133203030200d0a374538203234203536203133203131203346203933203030204239200d0a374538203235203743203741203030203030203030203030204336200d0a374538203236204644203030203030203144203033203144203033200d0a374538203237203146203033203146203033203030203030203030200d0a374538203238203030203030203030203030203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 02 0F FF E7 F0 00 00 00 00 00 00 00 00 2E 01 F7 24 2C 03 00 64 00 05 40 13 00 56 13 11 3F 93 00 B9 7C 7A 00 00 00 00 C6 FD 00 00 1D 03 1D 03 1F 03 1F 03 00 00 00 00 00 00 00 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 60,
+        "payload_hex": "61 02 0F FF E7 F0 00 00 00 00 00 00 00 00 2E 01 F7 24 2C 03 00 64 00 05 40 13 00 56 13 11 3F 93 00 B9 7C 7A 00 00 00 00 C6 FD 00 00 1D 03 1D 03 1F 03 1F 03 00 00 00 00 00 00 00 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "I30_COMMANDED_EVAPORATIVE_PURGE",
+        "I30_FUEL_INJECTION_TIMING_1",
+        "I30_FUEL_INJECTION_TIMING_2",
+        "I30_FUEL_INJECTION_TIMING_3",
+        "I30_FUEL_INJECTION_TIMING_4",
+        "I30_OXYGEN_SENSOR_11",
+        "I30_OXYGEN_SENSOR_21",
+        "I30_VSS_V2"
+      ],
+      "repository_command_ids": [
+        "7E0.7E8.2102|f=2023-;-2017"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:45.087780+03:00",
+      "elapsed_seconds": 10.175,
+      "command": "2103",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "2103\r7E8 10 31 61 03 EA 2A FF E1 \r\n7E8 21 69 1D FF FF 04 00 04 \r\n7E8 22 00 9F 00 00 00 00 00 \r\n7E8 23 00 10 00 00 81 00 05 \r\n7E8 24 00 45 00 57 FF A8 68 \r\n7E8 25 00 B6 0A CE 46 3F 03 \r\n7E8 26 05 03 0A 00 00 00 00 \r\n7E8 27 00 00 00 00 00 00 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130330d374538203130203331203631203033204541203241204646204531200d0a374538203231203639203144204646204646203034203030203034200d0a374538203232203030203946203030203030203030203030203030200d0a374538203233203030203130203030203030203831203030203035200d0a374538203234203030203435203030203537204646204138203638200d0a374538203235203030204236203041204345203436203346203033200d0a374538203236203035203033203041203030203030203030203030200d0a374538203237203030203030203030203030203030203030203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 03 EA 2A FF E1 69 1D FF FF 04 00 04 00 9F 00 00 00 00 00 00 10 00 00 81 00 05 00 45 00 57 FF A8 68 00 B6 0A CE 46 3F 03 05 03 0A 00 00 00 00 00"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 49,
+        "payload_hex": "61 03 EA 2A FF E1 69 1D FF FF 04 00 04 00 9F 00 00 00 00 00 00 10 00 00 81 00 05 00 45 00 57 FF A8 68 00 B6 0A CE 46 3F 03 05 03 0A 00 00 00 00 00",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "I30_DISTANCE_SINCE_LAST_DPF_REGEN",
+        "I30_EXHAUST_GAS_T",
+        "I30_ODO",
+        "I30_ODO_LAST_DPF_REGEN"
+      ],
+      "repository_command_ids": [
+        "7E0.7E8.2103"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:45.314375+03:00",
+      "elapsed_seconds": 10.402,
+      "command": "2104",
+      "target_ecu": "7E8",
+      "cycle": 1,
+      "role": "OBDb 2009 supported-list request",
+      "raw_text": "2104\r7E8 10 2F 61 04 AB E1 E1 EF \r\n7E8 21 D8 80 00 00 F8 FF 00 \r\n7E8 22 00 63 7F 00 00 16 03 \r\n7E8 23 00 FC 00 00 00 00 00 \r\n7E8 24 00 00 00 00 00 00 00 \r\n7E8 25 00 00 00 00 59 13 00 \r\n7E8 26 CF 01 00 A7 D0 07 00 \r\n\r\n>",
+      "raw_bytes_hex": "323130340d374538203130203246203631203034204142204531204531204546200d0a374538203231204438203830203030203030204638204646203030200d0a374538203232203030203633203746203030203030203136203033200d0a374538203233203030204643203030203030203030203030203030200d0a374538203234203030203030203030203030203030203030203030200d0a374538203235203030203030203030203030203539203133203030200d0a374538203236204346203031203030204137204430203037203030200d0a0d0a3e",
+      "complete_prompt": true,
+      "analysis": {
+        "ecu": "7E8",
+        "payloads_hex": [
+          "61 04 AB E1 E1 EF D8 80 00 00 F8 FF 00 00 63 7F 00 00 16 03 00 FC 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 59 13 00 CF 01 00 A7 D0 07"
+        ],
+        "framing_issues": [],
+        "status": "positive_response",
+        "payload_length": 47,
+        "payload_hex": "61 04 AB E1 E1 EF D8 80 00 00 F8 FF 00 00 63 7F 00 00 16 03 00 FC 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 59 13 00 CF 01 00 A7 D0 07",
+        "note": "Raw only; no manufacturer layout or Mode 06 count inferred."
+      },
+      "repository_signal_ids": [
+        "I30_COOLANT_FAN_HIGH_SPEED_1_8",
+        "I30_COOLANT_FAN_LOW_SPEED_1_8"
+      ],
+      "repository_command_ids": [
+        "7E0.7E8.2104|f=2023-;-2017"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T20:54:45.534127+03:00",
+      "elapsed_seconds": 10.622,
+      "command": "ATAR",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATAR\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415441520d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    },
+    {
+      "timestamp": "2026-12-28T20:54:45.562682+03:00",
+      "elapsed_seconds": 10.65,
+      "command": "ATSH7DF",
+      "target_ecu": "7E8",
+      "cycle": null,
+      "role": null,
+      "raw_text": "ATSH7DF\rOK\r\n\r\n>",
+      "raw_bytes_hex": "415453483744460d4f4b0d0a0d0a3e",
+      "complete_prompt": true
+    }
+  ],
+  "port": "REDACTED",
+  "sanitization": "Local paths, port identity and unrelated metadata removed. Diagnostic request/response bytes and acquisition timing retained."
+}
