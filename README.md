@@ -45,7 +45,19 @@ created one-take captures. It never opens a serial port. Optional exploratory se
 python3 tools/find-hyundai-fields.py
 ```
 
-That search ranks hypotheses; it does not validate or automatically promote mappings.
+That search ranks hypotheses. To reproduce the [additional field relationships](docs/findings.md#exploratory-field-relationships)
+without changing the seven decoder mappings, run the offline checker.
+
+```bash
+python3 tools/check-i30-candidates.py
+python3 tools/check-i30-candidates.py --details evidence/captures/capture-06.json
+```
+
+By default the checker reads only the published evidence. Pass one or more
+capture JSON files to check new observations separately. The JSON report includes
+per-capture and pooled summaries. `--details` adds zero-based exchange indices and
+sample values. In all 19 published `21A0` replies, a third field exactly matches
+the difference of the two RPM-like channels. Their physical identities remain open.
 
 ## Capture from a vehicle
 

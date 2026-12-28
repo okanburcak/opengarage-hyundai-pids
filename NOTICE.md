@@ -23,3 +23,20 @@ separate from the CC licence conditions. No message has been sent on the owner's
 
 Hyundai is a trademark of its respective owner. This independent project has no
 manufacturer affiliation or endorsement. Licence labels are not a legal warranty.
+
+## Exploratory field checks
+
+Signal formula data in `tools/check-i30-candidates.py` and `docs/findings.md`
+adapt [Hyundai-i30 definitions by OBDb contributors](https://github.com/OBDb/Hyundai-i30/blob/02186a103411e5d4edfa976cff70468c1eceafaf/signalsets/v3/default.json)
+under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+The signal data and adaptations retain that license. The Python implementation
+is MIT. See also the [Pelican i30 parameter catalog](https://pelican.clutch.engineering/cars/hyundai/i30/parameters).
+
+- The `I30_TURBINE_SPD`, `I30_TQ_CONV_SLIP` and `I30_ATF_T_7E0` leads come
+  from the `7E0` version of `21A0`. The checker tests them on the observed
+  `7E1` layout using little-endian speed and slip words.
+- The `I30_OXYGEN_SENSOR_11` and `I30_OXYGEN_SENSOR_21` scales come from
+  `2102`. Here they are tested on `2103` data offsets 12 and 22.
+
+The published captures provide the observations. These adaptations do not
+establish OBDb support for this vehicle.
