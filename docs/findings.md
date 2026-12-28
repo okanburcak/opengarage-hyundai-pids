@@ -45,3 +45,71 @@ they do not establish when a misfire occurred or prove a mechanical diagnosis.
 No complete ECU image was acquired. Readable diagnostic responses are not a
 firmware backup. No calibration ID is established in the published evidence. The
 prepared full one-take capture has only been exercised against a simulator so far.
+
+## Exploratory field relationships
+
+Run `python3 tools/check-i30-candidates.py --details` to reproduce these observations.
+The checker uses the stored parser results. It requires a complete prompt, one
+positive payload, no framing errors, matching target and responder, the observed
+full length above and the following bytes after `61 xx` for each block.
+
+| Request | Response ECU | First four data bytes |
+|---|---|---|
+| `21A0` | `7E9` | `7F 70 44 DE` |
+| `2103` | `7E8` | `EA 2A FF E1` |
+| `2102` | `7E8` | `0F FF E7 F0` |
+
+These conservative checks may exclude other valid layouts. A match alone cannot
+identify the ECU calibration. The checker reports rejected blocks separately.
+Below, `W(i)` is the unsigned little-endian word starting at offset i and
+`B(i)` is one byte. Offsets start at zero after `61 xx`. See
+[NOTICE](../NOTICE.md) for the OBDb formulas adapted to these layouts.
+
+### Transmission speed difference
+
+In 19 of 19 replies across captures 01, 02, 03 and 05, the residual in rpm is zero.
+
+```text
+A = W(4) / 4
+B = W(8) / 4
+slip_candidate = W(13) / 4 - 512
+residual = A - B - slip_candidate
+```
+
+The first `21A0` in capture 03 gives 624 − 652 = −28 rpm. This tests the sign
+as well as the scale. The identity supports a possible engine speed, turbine
+speed and converter slip interpretation. An ECU could derive one field from
+the others. Confirm the labels against time-aligned transmission scan data
+where the two speeds diverge before adopting them.
+
+The proposed ATF reading `B(33) - 40` gives 30, 28–29, 57 and 82 °C in those
+four captures, respectively. There is no paired ATF reference. Compare with a
+labelled scan reading from cold soak through warm-up, especially when intake
+and transmission temperatures differ.
+
+### Oxygen voltage and complementary words
+
+Capture 06 supplies all ten oxygen comparisons. For each `2103` the checker
+requires matching Mode 01 requests immediately before and after, in the same
+cycle and within 0.5 seconds on each side. It compares the proposed voltage
+with the interval between the two references. The last column gives the
+largest distance beyond the nearer endpoint for readings outside that interval.
+
+| Candidate | Formula in volts | Reference | Inside | Max outside |
+|---|---|---|---|---|
+| Upstream | `B(12) × 0.00521 − 0.2` | `0114` | 4/5 | 0.71 mV |
+| Downstream | `B(22) × 0.00521 − 0.2` | `0115` | 2/5 | 3.81 mV |
+
+Both gaps are below one 5 mV reference step. Fast voltage changes can occur
+between requests. Test the fixed formulas on a new dedicated recording before
+drawing conclusions. Broad one-take cycles can yield zero immediate brackets.
+
+Separately, `W(27) + W(29) = 65535` in 31 of 31 `2103` replies. The two words
+encode complementary values. Their meaning is unknown.
+
+### Pressure correlation
+
+In 90 `2102` replies, `W(12)` and the MAP candidate `W(14) / 256` have pooled
+Pearson r = 0.99789. Capture 06 alone gives r = 0.998821 across 30 replies.
+Small, narrow-range captures vary widely. Constant series give a null result.
+The correlation leaves the units of `W(12)` and the MAP resolution unresolved.
