@@ -4,9 +4,6 @@
 import importlib.util
 import json
 from pathlib import Path
-import fcntl
-import termios
-import os
 import re
 import time
 import argparse
@@ -62,6 +59,7 @@ def identification(probe, request, response):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port', default='/dev/rfcomm0')
+    parser.add_argument('--stage', choices=('ignition', 'cold', 'warm'))
     parser.add_argument('--rounds', type=int, choices=range(1,16), default=15)
     parser.add_argument('--output-dir', type=Path, default=ROOT.parent/'captures')
     args=parser.parse_args()
@@ -73,9 +71,7 @@ def main():
     probe=None
     error=None
     try:
-        with b.serial.Serial(device,38400,timeout=.2,write_timeout=3,exclusive=True) as port:
-            fcntl.ioctl(port.fileno(),termios.TIOCEXCL)
-            if v.port_owners(device)-{os.getpid()}:raise RuntimeError('Port ownership changed; stopping before requests')
+        with v.exclusive_port(device) as port:
             probe=b.Probe(port,folder,'one-take')
             probe.document.update(command_plan=PLAN, capture_type='one comprehensive read-only capture',
                                   ownership_check='fuser before/after open plus TIOCEXCL',
@@ -92,6 +88,9 @@ def main():
             probe.address('7E0','7E8')
             speed=probe.exchange('010D',role='stationary check')['analysis'].get('standard',{}).get('value')
             if speed != 0:raise RuntimeError('Stationary vehicle not confirmed; stopping')
+            if args.stage:
+                probe.document['operator_stage'] = args.stage
+                v.check_engine(probe, args.stage)
             for request,response in (('7E0','7E8'),('7E1','7E9')):
                 probe.document['identification'].append(identification(probe,request,response))
                 probe.save()
@@ -106,6 +105,9 @@ def main():
             deadline=time.monotonic()+90
             for cycle in range(1,args.rounds+1):
                 if time.monotonic()>=deadline:break
+                if args.stage:
+                    v.check_stationary(probe)
+                    print(f'Progress: {cycle}/{args.rounds}', flush=True)
                 for c in REFS:probe.exchange(c,cycle=cycle,role='reference_before')
                 for c in BLOCKS:probe.exchange(c,cycle=cycle,role='known Hyundai engine block')
                 for c in reversed(REFS):probe.exchange(c,cycle=cycle,role='reference_after')
